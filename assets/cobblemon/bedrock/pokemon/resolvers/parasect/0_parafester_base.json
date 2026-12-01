@@ -1,0 +1,21 @@
+{
+  "species": "cobblemon:parafester",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [ ],
+      "model": "cobblemon:parafester.geo",
+      "poser": "cobblemon:parafester",
+      "texture": "cobblemon:textures/pokemon/parafester/parafester.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/parafester/parafester_shiny.png",
+      "layers": []
+    }
+    
+  ]
+}

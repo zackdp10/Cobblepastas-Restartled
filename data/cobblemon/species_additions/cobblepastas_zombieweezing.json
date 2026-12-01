@@ -1,5 +1,15 @@
 {
-  "target": "cobblemon:koffing",
+  "target": "cobblemon:weezing",
+  "evolutions": [
+    {
+      "id": "weezing-heeving-item_interact",
+      "variant": "item_interact",
+      "result": "heeving",
+      "consumeHeldItem": false,
+      "requirements": [],
+      "requiredContext": "cobblepastas:mist_stone"
+    }
+  ],
   "forms": [
     {
       "name": "Diseased",
@@ -30,6 +40,19 @@
           "melee_attack"
         ]
       }
+    }
+  ],
+  "aspects": [
+   "diseased"
+   ],
+  "evolutions": [
+    {
+      "id": "weezing-heeving-item_interact",
+      "variant": "item_interact",
+      "result": "heeving",
+      "consumeHeldItem": false,
+      "requirements": [],
+      "requiredContext": "cobblepastas:mist_stone"
     }
   ]
     }

@@ -1,0 +1,69 @@
+{
+ "head": "head",
+  "portraitScale": 1.8,
+  "portraitTranslation": [-0.35, -0.8, 0],
+  "profileScale": 0.8,
+  "profileTranslation": [0, 0.52, 0.0],
+  "rootBone": "parafester",
+ "animations": {
+  "faint": "q.bedrock_primary('parafester', 'faint')",
+    "recoil": "q.bedrock_stateful('parafester', 'recoil')",
+   "cry": "q.bedrock('parafester', 'cry', q.curve('symmetrical_wide'))"
+ },
+ "poses": {
+   "standing": {
+     "poseName": "standing",
+     "transformTicks": 10,
+     "isBattle":false,
+     "condition": "!q.in_air",
+     "poseTypes": [
+       "STAND",
+       "NONE",
+       "PORTRAIT",
+       "PROFILE"
+     ],
+     "animations": [
+       "q.look('head')",
+       "q.bedrock('parafester', 'ground_idle')"
+     ]
+   },
+   "walking": {
+     "poseName": "walking",
+     "transformTicks": 10,
+     "condition": "!q.in_air && !q.is_sprinting",
+     "poseTypes": [ "WALK"],
+     "animations": [ "q.bedrock('parafester', 'ground_walk')" ]
+   },
+    "running": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "isBattle": false,
+      "condition": "!q.in_air && q.is_sprinting",
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('parafester', 'ground_run')"
+      ]
+    },
+    "in-air": {
+      "poseTypes": [
+        "STAND",
+        "WALK"
+      ],
+      "isBattle": false,
+      "condition": "q.in_air && q.is_ridden",
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('parafester', 'ride_jump')"
+      ],
+      "transformTicks": 2,
+      "transformToTicks": 2
+    },
+   "sleeping": {
+     "poseName": "sleeping",
+     "transformTicks": 10,
+     "poseTypes": [ "SLEEP"],
+     "animations": [ "q.bedrock('parafester', 'sleep')" ]
+   }
+ }
+}

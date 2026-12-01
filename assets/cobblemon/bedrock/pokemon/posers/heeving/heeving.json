@@ -1,0 +1,40 @@
+{
+  "portraitScale": 2,
+  "portraitTranslation": [ -0.4, 0.5, 0],
+  "profileScale": 0.7,
+  "profileTranslation": [0, 0.6, 0],
+  "rootBone": "heeving",
+  "animations": {
+    "cry": "q.bedrock_stateful('heeving', 'cry')",
+    "recoil": "q.bedrock_stateful('heeving', 'recoil')",
+    "physical": "q.bedrock_primary('heeving', 'physical', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('heeving', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('heeving', 'status', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": ["STAND", "HOVER", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('heeving', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('heeving', 'quirk_blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "FLY", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('heeving', 'air_fly')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('heeving', 'quirk_blink')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('heeving', 'sleep')"]
+    }
+  }
+}

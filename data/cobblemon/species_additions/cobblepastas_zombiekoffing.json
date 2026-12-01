@@ -31,6 +31,26 @@
         ]
       }
     }
+  ],
+  "aspects": [
+   "diseased"
+   ],
+  "evolutions": [
+    {
+      "id": "koffing_weezing",
+      "variant": "level_up",
+      "result": "weezing",
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "doublehit"
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 35
+        }
+      ]
+    }
   ]
     }
   ]

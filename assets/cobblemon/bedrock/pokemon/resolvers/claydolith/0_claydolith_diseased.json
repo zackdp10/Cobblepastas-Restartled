@@ -1,0 +1,48 @@
+{
+  "species": "cobblemon:claydolith",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [ "diseased" ],
+      "model": "cobblemon:claydolith.geo",
+      "poser": "cobblemon:claydolith",
+      "texture": "cobblemon:textures/pokemon/claydolith/claydolith_zombie.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/claydolith/claydolith_zombie_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny", "diseased"
+      ],
+      "texture": "cobblemon:textures/pokemon/claydolith/claydolith_zombie_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/claydolith/claydolith_zombie_shiny_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha", "diseased"
+      ],
+      "layers": [
+        {
+          "name": "alpha",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/claydolith/claydolith_zombie_alpha_eyes.png",
+          "translucent": false
+        }
+      ]
+    }
+    
+  ]
+}

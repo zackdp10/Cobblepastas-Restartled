@@ -1,5 +1,15 @@
 {
   "target": "cobblemon:parasect",
+  "evolutions": [
+    {
+      "id": "parasect-parafester-item_interact",
+      "variant": "item_interact",
+      "result": "parafester",
+      "consumeHeldItem": false,
+      "requirements": [],
+      "requiredContext": "cobblepastas:mist_stone"
+    }
+  ],
   "forms": [
     {
       "name": "Diseased",
@@ -30,6 +40,19 @@
           "melee_attack"
         ]
       }
+    }
+  ],
+  "aspects": [
+   "diseased"
+   ],
+  "evolutions": [
+    {
+      "id": "parasect-parafester-item_interact",
+      "variant": "item_interact",
+      "result": "parafester",
+      "consumeHeldItem": false,
+      "requirements": [],
+      "requiredContext": "cobblepastas:mist_stone"
     }
   ]
     }

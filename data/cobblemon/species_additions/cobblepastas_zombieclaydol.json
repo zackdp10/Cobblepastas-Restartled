@@ -1,5 +1,15 @@
 {
   "target": "cobblemon:claydol",
+  "evolutions": [
+    {
+      "id": "claydol-claydolith-item_interact",
+      "variant": "item_interact",
+      "result": "claydolith",
+      "consumeHeldItem": false,
+      "requirements": [],
+      "requiredContext": "cobblepastas:mist_stone"
+    }
+  ],
   "forms": [
     {
       "name": "Diseased",
@@ -30,6 +40,19 @@
           "melee_attack"
         ]
       }
+    }
+  ],
+  "aspects": [
+   "diseased"
+   ],
+  "evolutions": [
+    {
+      "id": "claydol-claydolith-item_interact",
+      "variant": "item_interact",
+      "result": "claydolith",
+      "consumeHeldItem": false,
+      "requirements": [],
+      "requiredContext": "cobblepastas:mist_stone"
     }
   ]
     }

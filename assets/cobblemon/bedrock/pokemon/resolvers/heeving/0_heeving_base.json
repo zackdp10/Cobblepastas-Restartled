@@ -1,0 +1,21 @@
+{
+  "species": "cobblemon:heeving",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "model": "cobblemon:heeving.geo",
+      "poser": "cobblemon:heeving",
+      "texture": "cobblemon:textures/pokemon/heeving/heeving.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/heeving/heeving_shiny.png",
+      "layers": []
+    }
+    
+  ]
+}

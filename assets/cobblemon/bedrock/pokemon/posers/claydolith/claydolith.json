@@ -1,0 +1,73 @@
+{
+  "portraitScale": 2,
+  "portraitTranslation": [
+    -0.5,
+    1,
+    0
+  ],
+  "profileScale": 0.5,
+  "profileTranslation": [
+    0,
+    1,
+    0
+  ],
+  "rootBone": "claydolith",
+  "animations": {
+    "cry": "q.bedrock_stateful('claydolith', 'cry')",
+    "recoil": "q.bedrock_stateful('claydolith', 'recoil')",
+    "faint": "q.bedrock_primary('claydolith', 'faint', q.curve('one'))"
+  },
+  "poses": {
+    "standong": {
+      "poseTypes": [
+        "STAND",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.bedrock('claydolith', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('claydolith', 'quirk_blink')"
+      ]
+    },
+    "hover": {
+      "poseTypes": [
+        "HOVER",
+        "FLOAT",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.bedrock('claydolith', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('claydolith', 'quirk_blink')"
+      ]
+    },
+    "fly": {
+      "poseTypes": [
+        "WALK",
+        "FLY",
+        "SWIM"
+      ],
+      "animations": [
+        "q.bedrock('claydolith', 'ground_walk')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('claydolith', 'quirk_blink')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('claydolith', 'sleep')"
+      ]
+    }
+  }
+}

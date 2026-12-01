@@ -2,10 +2,13 @@
   "pokemon": [
     "koffing",
     "weezing",
+    "heeving",
     "baltoy",
     "claydol",
+    "claydolith",
     "paras",
-    "parasect"
+    "parasect",
+    "parafester"
   ],
   "features": [
     "diseased"
