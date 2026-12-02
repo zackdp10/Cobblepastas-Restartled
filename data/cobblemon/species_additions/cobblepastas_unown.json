@@ -75,6 +75,7 @@
     {
       "type": "cobblemon:add_tasks_to_activity",
       "activity": "idle",
+      "condition": "q.entity.is_wild",
       "tasksByPriority": {
         "7": [
           {
