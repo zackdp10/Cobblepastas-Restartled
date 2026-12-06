@@ -1,91 +1,53 @@
 {
-  "animations": {
-    "cry": "q.bedrock_primary('pastamissingno', 'cry', q.curve('symmetrical_wide'), q.exclude_labels('all'))",
-    "faint": "q.bedrock_primary('pastamissingno', 'faint', q.curve('one'))",
-    "physical": "q.bedrock_primary('pastamissingno', 'physical', q.curve('symmetrical_wide'))",
-    "recoil": "q.bedrock_stateful('pastamissingno', 'recoil')",
-    "special": "q.bedrock_primary('pastamissingno', 'special', q.curve('symmetrical_wide'))"
-  },
   "portraitScale": 1,
-  "portraitTranslation": [
-    0,
-    1.85,
-    0
-  ],
+  "portraitTranslation": [ 0, 1.85, 0 ],
   "profileScale": 0.4,
-  "profileTranslation": [
-    0,
-    1.18,
-    0
-  ],
+  "profileTranslation": [ 0, 1.18, 0 ],
   "rootBone": "pastamissingno",
+  "animations": {
+    "cry": "q.bedrock_stateful('pastamissingno', 'cry')",
+    "recoil": "q.bedrock_stateful('pastamissingno', 'recoil')",
+    "faint": "q.bedrock_primary('pastamissingno', 'faint'), q.curve('symmetrical_wide')",
+    "physical": "q.bedrock_primary('pastamissingno', 'physical'), q.curve('symmetrical_wide')",
+    "special": "q.bedrock_primary('pastamissingno', 'special'), q.curve('symmetrical_wide')"
+  },
   "poses": {
-    "standing": {
-      "poseName": "standing",
-      "transformTicks": 10,
+    "hover": {
       "poseTypes": [
         "STAND",
+        "FLOAT",
+        "HOVER",
         "NONE",
         "PORTRAIT",
         "PROFILE"
       ],
       "animations": [
-        "q.bedrock('pastamissingno', 'ground_idle')"
+        "q.bedrock('pastamissingno', 'air_hover')"
       ],
       "quirks": [
-        "q.bedrock_quirk('pastamissingno', 'blink')"
-      ]
-    },
-    "walking": {
-      "poseName": "walking",
-      "transformTicks": 10,
-      "poseTypes": [
-        "WALK"
-      ],
-      "animations": [
-        "q.bedrock('pastamissingno', 'ground_walk')"
-      ],
-      "quirks": [
-        "q.bedrock_quirk('pastamissingno', 'blink')"
-      ]
-    },
-    "hover": {
-      "poseName": "hover",
-      "transformTicks": 10,
-      "poseTypes": [
-        "HOVER"
-      ],
-      "animations": [
-        "q.bedrock('pastamissingno', 'air_idle')"
-      ],
-      "quirks": [
-        "q.bedrock_quirk('pastamissingno', 'blink')"
+        "q.bedrock_quirk('pastamissingno', 'quirk_glitch'), q.bedrock_quirk('pastamissingno', 'quirk_glitch2', 10, 25, 1)"
       ]
     },
     "fly": {
-      "poseName": "fly",
-      "transformTicks": 10,
       "poseTypes": [
-        "FLY"
+        "WALK",
+        "FLY",
+        "SWIM"
       ],
       "animations": [
         "q.bedrock('pastamissingno', 'air_fly')"
       ],
       "quirks": [
-        "q.bedrock_quirk('pastamissingno', 'blink')"
+        "q.bedrock_quirk('pastamissingno', 'quirk_glitch'), q.bedrock_quirk('pastamissingno', 'quirk_glitch2', 20, 50, 1)"
       ]
     },
     "sleep": {
-      "poseName": "sleep",
       "poseTypes": [
         "SLEEP"
       ],
       "animations": [
         "q.bedrock('pastamissingno', 'sleep')"
-      ],
-      "namedAnimations": {
-        "cry": "q.bedrock_stateful('dummy', 'cry')"
-      }
+      ]
     }
   }
 }

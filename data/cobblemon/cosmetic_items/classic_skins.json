@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "pastamissingno", "xthreetwo", "ghost", "unownking"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblepastas:glitched_item",
+      "aspects": [
+        "pastasretro"
+      ]
+    }
+  ]
+}

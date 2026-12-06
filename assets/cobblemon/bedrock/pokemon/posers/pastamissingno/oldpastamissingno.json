@@ -1,0 +1,91 @@
+{
+  "animations": {
+    "cry": "q.bedrock_primary('oldpastamissingno', 'cry', q.curve('symmetrical_wide'), q.exclude_labels('all'))",
+    "faint": "q.bedrock_primary('oldpastamissingno', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('oldpastamissingno', 'physical', q.curve('symmetrical_wide'))",
+    "recoil": "q.bedrock_stateful('oldpastamissingno', 'recoil')",
+    "special": "q.bedrock_primary('oldpastamissingno', 'special', q.curve('symmetrical_wide'))"
+  },
+  "portraitScale": 1,
+  "portraitTranslation": [
+    0,
+    1.85,
+    0
+  ],
+  "profileScale": 0.4,
+  "profileTranslation": [
+    0,
+    1.18,
+    0
+  ],
+  "rootBone": "oldpastamissingno",
+  "poses": {
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.bedrock('oldpastamissingno', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('oldpastamissingno', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('oldpastamissingno', 'ground_walk')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('oldpastamissingno', 'blink')"
+      ]
+    },
+    "hover": {
+      "poseName": "hover",
+      "transformTicks": 10,
+      "poseTypes": [
+        "HOVER"
+      ],
+      "animations": [
+        "q.bedrock('oldpastamissingno', 'air_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('oldpastamissingno', 'blink')"
+      ]
+    },
+    "fly": {
+      "poseName": "fly",
+      "transformTicks": 10,
+      "poseTypes": [
+        "FLY"
+      ],
+      "animations": [
+        "q.bedrock('oldpastamissingno', 'air_fly')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('oldpastamissingno', 'blink')"
+      ]
+    },
+    "sleep": {
+      "poseName": "sleep",
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('oldpastamissingno', 'sleep')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
+    }
+  }
+}
