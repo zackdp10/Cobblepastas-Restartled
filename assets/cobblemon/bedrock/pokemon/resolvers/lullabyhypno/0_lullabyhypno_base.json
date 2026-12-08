@@ -1,0 +1,21 @@
+{
+  "species": "cobblemon:lullabyhypno",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "model": "cobblemon:lullabyhypno.geo",
+      "poser": "cobblemon:lullabyhypno",
+      "texture": "cobblemon:textures/pokemon/lullabyhypno/lullabyhypno.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/lullabyhypno/lullabyhypno_shiny.png",
+      "layers": []
+    }
+    
+  ]
+}

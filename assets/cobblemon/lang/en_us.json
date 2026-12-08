@@ -313,5 +313,7 @@
   "cobblemon.species.hellbell.desc": "Once it chooses a Trainer, Hell Bell refuses to leave their side. Its slow tolling guides them toward its former master, where a seemingly harmless request seals a terrible bargain. Those who surrender their true name are said to lose ownership of their very soul.",
   "cobblemon.ability.deathtoll": "Death Toll",
   "cobblemon.ability.deathtoll.desc": "After taking a physical hit, this Pokémon’s next damaging move deals 25% more damage. The effect does not stack and ends when it switches out.",
-  "cobblemon.battle.activate.deathtoll": "%1$s’s Death Toll empowered its next attack!"
+  "cobblemon.battle.activate.deathtoll": "%1$s’s Death Toll empowered its next attack!",
+  "cobblemon.species.lullabyhypno.name": "Hypno",
+  "cobblemon.species.lullabyhypno.desc": ""
 }
