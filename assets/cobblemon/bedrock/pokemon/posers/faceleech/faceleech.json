@@ -40,6 +40,28 @@
         "q.bedrock('faceleech', 'ground_walk')"
       ]
     },
+    "shoulderleft": {
+      "poseName": "shoulderleft",
+      "transformTicks": 10,
+      "poseTypes": [
+        "SHOULDER_LEFT"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('faceleech', 'shoulder_left')"
+      ]
+    },
+    "shoulderright": {
+      "poseName": "shoulderright",
+      "transformTicks": 10,
+      "poseTypes": [
+        "SHOULDER_RIGHT"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('faceleech', 'shoulder_right')"
+      ]
+    },
     "sleeping": {
       "poseName": "sleeping",
       "transformTicks": 10,
