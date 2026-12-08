@@ -53,7 +53,17 @@
           "texture": "cobblemon:textures/pokemon/pastamissingno/oldpastamissingno_shiny.png"
         }
       ]
+    },
+    {
+      "aspects": [ "alpha" ],
+      "layers": [
+        {
+          "name": "alpha",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/pastamissingno/pastamissingno_alpha_eyes.png",
+	  "translucent": false
+        }
+      ]
     }
-  
   ]
 }
