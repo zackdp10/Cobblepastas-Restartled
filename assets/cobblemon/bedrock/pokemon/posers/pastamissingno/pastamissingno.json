@@ -25,7 +25,8 @@
         "q.bedrock('pastamissingno', 'air_hover')"
       ],
       "quirks": [
-        "q.bedrock_quirk('pastamissingno', 'quirk_glitch'), q.bedrock_quirk('pastamissingno', 'quirk_glitch2', 10, 25, 1)"
+        "q.bedrock_quirk('pastamissingno', 'quirk_glitch')",
+        "q.bedrock_quirk('pastamissingno', 'quirk_glitch2', 10, 25, 1)"
       ]
     },
     "fly": {
@@ -38,7 +39,8 @@
         "q.bedrock('pastamissingno', 'air_fly')"
       ],
       "quirks": [
-        "q.bedrock_quirk('pastamissingno', 'quirk_glitch'), q.bedrock_quirk('pastamissingno', 'quirk_glitch2', 20, 50, 1)"
+        "q.bedrock_quirk('pastamissingno', 'quirk_glitch')",
+        "q.bedrock_quirk('pastamissingno', 'quirk_glitch2', 10, 25, 1)"
       ]
     },
     "sleep": {

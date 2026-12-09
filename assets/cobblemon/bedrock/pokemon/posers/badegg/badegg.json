@@ -26,7 +26,8 @@
         "q.bedrock('badegg', 'ground_idle')"
       ],
       "quirks": [
-        "q.bedrock_quirk('badegg', 'quirk_wiggle'), q.bedrock_quirk('badegg', 'quirk_shake', 10, 25, 1)"
+        "q.bedrock_quirk('badegg', 'quirk_wiggle')", 
+        "q.bedrock_quirk('badegg', 'quirk_shake', 10, 25, 1)"
       ]
     },
     "walking": {

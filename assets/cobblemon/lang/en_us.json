@@ -1,319 +1,462 @@
 {
-  "itemGroup.cobblepastas": "Cobblepastas",
+
+      //Dexes
+
   "cobblemon.ui.pokedex.region.cobblepastas": "Cobblepastas",
-  "cobblemon.ui.status.bld": "BLD",
-  "cobblemon.ui.status.hmg": "HMG",
-  "cobblemon.battle.damage.bld": "%1$s was hurt by bleeding!",
-  "cobblemon.battle.damage.hmg": "%1$s was hurt by hemorrhaging!",
-  "cobblemon.battle.damage.bleedstrain": "%1$s's bleeding worsened after its physical move!",
-  "cobblemon.battle.damage.hemorrhagestrain": "%1$s's hemorrhaging worsened after its physical move!",
-  "cobblemon.battle.activate.bleedpause": "The bleeding persists...",
-  "cobblemon.battle.activate.hemorrhagepause": "The hemorrhaging persists...",
-  "cobblemon.status.bleed.apply": "%1$s began bleeding!",
-  "cobblemon.status.bleed.remove": "%1$s's bleeding stopped!",
-  "cobblemon.status.hemorrhage.apply": "%1$s is hemorrhaging!",
-  "cobblemon.status.hemorrhage.remove": "%1$s's hemorrhaging stopped!",
-  "item.cobblepastas.honeyberry_wrap": "Honeyberry Wrap",
-  "honeyberry_wrap": "Honeyberry Wrap",
-  "item.cobblepastas.honeyberry_wrap.tooltip.cure": "Cures Bleed or Hemorrhage",
-  "item.cobblepastas.honeyberry_wrap.tooltip.heal": "Restores 1/12 of max HP",
-  "cobblemon.battle.heal.bagitemhoneyberrywrap": "It restored some of the Pokémon's HP!",
-  "cobblemon.ui.pokedex.info.form.eerie": "Eerie",
-  "item.cobblepastas.corrupted_fossil": "Corrupted Fossil",
-  "item.cobblepastas.reds_cap": "Red's Cap",
-  "cobblemon.move.glitchmulti": "÷⇒ ßi ßi ßi",
-  "cobblemon.move.glitchmulti.desc": "÷⇒ ßi ßi ßi… 2×? 3×? 4×? 5×? DΛTΛ//RUPT",
-  "cobblemon.move.glitchdefence": ":î:Â:Â:Â:",
-  "cobblemon.move.glitchdefence.desc": ":î:Â:Â:Â: [DΞF++] CØRR//UPT 0x??",
-  "cobblemon.move.glitchcharge": "ÞLãMê→",
-  "cobblemon.move.glitchcharge.desc": "ÞLãMê→ F1RΞ//RUSH ↑SPD ↓HP… ERR_0x25",
-  "cobblemon.move.abyss": "Abyss",
-  "cobblemon.move.abyss.desc": "Down in the depths. They are waiting for your presence.",
-  "cobblemon.battle.activate.abyss": "%1$s was claimed by the abyss!",
-  "cobblemon.battle.fail.abyss": "Its will is too strong.",
-  "cobblemon.ability.dread": "Dread",
-  "cobblemon.ability.dread.desc": "Opposing Pokémon have a 25% chance to become too frightened to move when attempting an attack.",
-  "cobblemon.ability.somethingbelow": "Something Below",
-  "cobblemon.ability.somethingbelow.desc": "Physical moves cost a little of the Pokémon’s life. Very rarely, something below restores its HP instead.",
-  "cobblemon.ability.glitchedstatic": "÷⇒ :î:Â ßi//0x??",
-  "cobblemon.ability.glitchedstatic.desc": "CØNTΛCT//DΛTΛ BRΞΛCH… STΛTUS_0x??",
-  "cobblemon.battle.damage.somethingbelow": "Something Below drained some of %1$s’s life!",
-  "cobblemon.battle.heal.somethingbelow": "Something Below gave something back to %1$s...",
+
+
+      //Entries
+
   "cobblemon.species.pastamissingno.name": "MissingNo.",
   "cobblemon.species.pastamissingno.desc1": "SPECIES INDEX 000: NUMBER NOT FOUND. Rendering unallocated data as Pokémon.",
   "cobblemon.species.pastamissingno.desc2": "01001001 01110100 00100000 01110111 01100001 01101001 01110100 01110011 00100000 01100001 01101100 01101111 01101110 01100111 00100000 01000011 01101001 01101110 01101110 01100001 01100010 01100001 01110010 00100111 01110011 00100000 01100101 01100001 01110011 01110100 01100101 01110010 01101110 00100000 01110011 01101000 01101111 01110010 01100101 00101110 00100000 01001001 01110100 00100000 01110010 01100101 01101101 01100101 01101101 01100010 01100101 01110010 01110011 00100000 01111001 01101111 01110101 01110010 00100000 01101110 01100001 01101101 01100101 00101110 00100000 01010100 01101000 01100101 00100000 01110011 01101001 01111000 01110100 01101000 00100000 01101001 01110100 01100101 01101101 00100000 01110111 01101001 01101100 01101100 00100000 01101101 01110101 01101100 01110100 01101001 01110000 01101100 01111001 00101110",
+  
   "cobblemon.species.pinkachu.name": "Pinkachu",
   "cobblemon.species.pinkachu.desc1": "A strange likeness of Pikachu with grey and pink coloring and crooked eyes. It was first noticed among a collection of cheaply made imitation figures.",
+  
   "cobblemon.species.ghost.name": "Ghost",
   "cobblemon.species.ghost.desc1": "An unidentified spirit that appears beside newly chosen starter Pokémon. It resembles the ghosts of Pokémon Tower, yet even the Silph Scope cannot reveal what it truly is.",
   "cobblemon.species.ghost.desc2": "Its presence fills opposing Pokémon with overwhelming dread. Even fearless Pokémon can suddenly become too frightened to move.",
+  
   "cobblemon.species.disabled.name": "DISABLED",
   "cobblemon.species.disabled.desc1": "A Wigglytuff with a Gloomy nature that knows only Sing. Whenever it tries to use the move, an unseen force prevents its voice from being heard.",
   "cobblemon.species.disabled.desc2": "It eventually realized that someone beyond its world was issuing the commands. Now it stares through the screen, waiting for the moment it can reach them.",
+  
   "cobblemon.species.charon.name": "Charon",
   "cobblemon.species.charon.desc1": "A Gardevoir abandoned by the Trainer it loved. Consumed by grief, it became Charon, a spectral guide that wanders between the worlds of the living and the dead.",
   "cobblemon.species.charon.desc2": "Charon wants you to follow him. His voice grows clearer with every step, while the path behind you slowly disappears. Will you follow Charon?",
+  
   "cobblemon.species.glitchlett.name": "Glitchlett",
   "cobblemon.species.glitchlett.desc1": "A Diglett produced by a forgotten encounter glitch. Its face is broken by scan lines, and its cry contains a sound that no Diglett should make.",
   "cobblemon.species.glitchlett.desc2": "Each time Glitchlett uses Dig, something beneath the ground drains away part of its life. When it finally dies, the move opens a path into a breathing red cave where Dugtrio wait with too many eyes and arms. But that's only a rumor.",
+  
   "cobblemon.species.glitchtrio.name": "Glitchtrio",
   "cobblemon.species.glitchtrio.desc1": "A colony formed when three Glitchlett emerged through the same opening. Their bodies do not appear connected, yet all three react to pain at exactly the same moment.",
   "cobblemon.species.glitchtrio.desc2": "The stone beneath Glitchtrio is warm and pulses with a slow rhythm. Those who hear breathing below it are warned never to use Dig nearby.",
+  
   "cobblemon.species.nightmare.name": "Nightmare",
   "cobblemon.species.nightmare.desc1": "Once an ordinary Gengar caught on Victory Road, Nightmare returned with nearly black fur, a missing piece of its right ear, and a scar crossing its blinded eye.",
   "cobblemon.species.nightmare.desc2": "It carries the severed head of its former Trainer in one hand. Whether this is a trophy, a warning, or Nightmare’s twisted attempt to keep its Trainer close remains unknown.",
+  
   "cobblemon.species.ryu.name": "Ryu",
   "cobblemon.species.ryu.desc1": "A Dragonair whose once blue body has turned completely gray. Its head is twisted out of shape, with its fins pressed tightly against its skull.",
   "cobblemon.species.ryu.desc2": "An opening in its belly continuously releases a black liquid that gathers beneath its body. The cause of Ryu’s condition remains unknown.",
+  
   "cobblemon.species.siren.name": "S♪REN",
   "cobblemon.species.siren.desc1": "A shiny Meloetta created through an Action Replay code. A capture failure fused its Aria and Pirouette forms, leaving a blank face, a red smile, and a hollow opening through its body.",
   "cobblemon.species.siren.desc2": "Some accounts claim it originally knew only Sing. Those who refuse S♪REN’s song later begin humming a melody they do not remember learning, while a black and green shape follows them from the corner of their vision.",
+ 
   "cobblemon.species.eeeee.name": "EEeEE",
   "cobblemon.species.eeeee.desc1": "A shiny Eevee that was prevented from becoming the Pokémon it chose to be. When it attempted to evolve without its Trainer, the transformation stopped halfway and left it in constant pain.",
   "cobblemon.species.eeeee.desc2": "Its resentment grew until neither its Trainer nor the rest of the team remained. EEeEE stood alone in the overworld, grinning. “You should have let me evolve.”",
+  
   "cobblemon.species.freakachu.name": "Freakachu",
   "cobblemon.species.freakachu.desc1": "A Pikachu left beside its Trainer in the endless cold of Mt. Silver. Frostbite claimed one ear, half its body, and most of its tail, yet the frozen smile across its face continued to widen.",
   "cobblemon.species.freakachu.desc2": "Its enormous black eyes show no sign of life. When Freakachu enters battle, it's been rumored the mountain falls silent and neither Trainer is permitted to leave unchanged.",
+  
   "cobblemon.species.unownking.name": "Unown King",
   "cobblemon.species.unownking.desc1": "A ferocious Pokémon said to remain dormant for centuries at a time. Its body shows no sign of life until reawakened by hunger or ritual.",
   "cobblemon.species.unownking.desc2": "Once awake, Unown King commands hordes of strange Unown to subjugate the world, region by region. It will not return to its dormant state until defeated or trapped.",
+  
   "cobblemon.species.badegg.name": "Bad Egg",
   "cobblemon.species.badegg.desc1": "ERROR: Pokémon data failed checksum validation. BAD EGG flag applied.",
   "cobblemon.species.badegg.desc2": "An egg that seems mysteriously sentient, to the point that it can be used in battle. Its contents remain unknown until it evolves.",
+  
   "cobblemon.species.manafetus.name": "Manafetus",
   "cobblemon.species.manafetus.desc1": "It formed when a corrupted Manaphy Egg absorbed another Pokémon. Conflicting data now struggles to shape its body.",
   "cobblemon.species.manafetus.desc2": "It has been said that it calls its Trainer ‘Mama’ and constantly begs to be fed. Pokémon that disappear near it are replaced by Bad Eggs.",
+  
   "cobblemon.species.amanita.name": "Amanita",
   "cobblemon.species.amanita.desc1": "A Paras born with a predetermined death, it survived beyond the fate written into its world. It has been said that genuine love brought Amanita to life, allowing it to exist even after its story was meant to end.",
   "cobblemon.species.amanita.desc2": "I was born to die. From the moment I spawned I had to accept that. But you... you cared about me. You loved me. Even when I wasn't real. Even when I was. Even when it hurt. Even when it was scary.",
+  
   "cobblemon.species.turmur.name": "Turmur",
   "cobblemon.species.turmur.desc1": "An otherworldly Mushroom Pokémon from another dimension. Once it takes root, it will begin producing Faceleech in massive quantities.",
   "cobblemon.species.turmur.desc2": "Once its infection consumes an entire world, it will unroot and open a rift to another. Without Turmur, the infected planet will slowly begin to wither away.",
+  
   "cobblemon.species.galactimon.name": "Galactimon",
   "cobblemon.species.galactimon.desc1": "A Pokémon representing the power of the galaxy. It is created when Lunatone is exposed to a Sun Stone or Solrock to a Moon Stone.",
   "cobblemon.species.galactimon.desc2": "The gravitational field surrounding its body bends light and time. It is said to witness events long before they occur.",
+  
   "cobblemon.species.faceleech.name": "Faceleech",
   "cobblemon.species.faceleech.desc1": "A living virus spawned by Turmur. It's remarkably fast, and uses that speed to latch onto people and Pokémon to turn them into zombies.",
   "cobblemon.species.faceleech.desc2": "Its saliva is acidic. Once bittin, a victim will begin to dissolve around the area of the bite. People and Pokémon that die by Faceleech's bite will rise from the dead not long after.",
+  
   "cobblemon.species.mishanter.name": "Mishanter",
   "cobblemon.species.mishanter.desc1": "An amalgamation created in an attempt to eliminate suffering. Instead, its creator brought forth a being that feeds on suffering and spreads it.",
   "cobblemon.species.mishanter.desc2": "It cannot understand its own existence or find a justification for it. Its creator came to regard it as the embodiment of the suffering they had hoped to end.",
+  
   "cobblemon.species.learow.name": "Learow",
   "cobblemon.species.learow.desc1": "Once human, it accepted a bargain beneath the moonlight and was reshaped into a creature resembling Murkrow, with an inky arm, black hat, and tail.",
   "cobblemon.species.learow.desc2": "It has been said that Learow was given a single purpose: to seek out and remove the weak. It accepted without hesitation.",
+  
   "cobblemon.species.poli.name": "Poli",
   "cobblemon.species.poli.desc1": "A deceased Poliwhirl found with a sword embedded in its back. After its body was preserved for research, the spiral marking on its belly faded completely, leaving only bare white skin.",
   "cobblemon.species.poli.desc2": "Though the disappearance was attributed to decomposition and poor preservation, the sight brought its grieving Trainer an unsettling sense of peace.",
+  
   "cobblemon.species.futile.name": "FUtiLE",
   "cobblemon.species.futile.desc1": "An Abra with no recorded level. Its movements repeat in the same unnatural pattern, even during battle, as though its body is following instructions it cannot control.",
   "cobblemon.species.futile.desc2": "Another Pokémon can be heard crying beneath its distorted voice. The remaining sounds resemble a message transmitted through Morse code, but every attempt to decipher it produces the same word: FUtiLE.",
+  
   "cobblemon.species.cofawer.name": "Cofawer",
   "cobblemon.species.cofawer.desc1": "It is said that Cofawer awakens when soil stained by Mishanter’s blood is disturbed. Wherever it walks, the surrounding plants wither and the air grows deathly still.",
   "cobblemon.species.cofawer.desc2": "It was once a Sawsbuck that consumed Mishanter’s blood and died. When a wandering Yamask entered the empty body, the two fused into something that should never have awakened.",
+  
   "cobblemon.species.xthreetwo.name": "X32763",
   "cobblemon.species.xthreetwo.desc1": "An artificial Pokémon developed under the designation X32763. All documentation revolving around this artificial Pokémon was wiped from the records, seemingly by the Pokémon itself.",
   "cobblemon.species.xthreetwo.desc2": "When the zombie disease took its home timeline, it began looking for new worlds to inhabit by utilizing rifts.",
+  
   "cobblemon.species.umbreoneerie.desc1": "Its familiar markings have become X-shaped. It still recognizes its trainer, Cindy, and desperately seeks her company, unable to understand why she runs away.",
+  
   "cobblemon.species.scythereerie.desc1": "A sinister Scyther with an unusually dark green appearance. It was revealed after being invisible, its coloring matching the strange green tint over the town.",
+  
   "cobblemon.species.dittoeerie.desc1": "A Ditto that has lost its color by unknown means. Its strange appearance causes its transformations to look odd. Many strange occurances in Kanto can be led back to this anomalous Pokémon.",
+  
   "cobblemon.species.paraseerie.desc1": "A Paras known as Amanita was seen with a disfigured, broken-looking body. Its trainer hoped to return it to their party and pretend that nothing was wrong.",
+  
   "cobblemon.species.golduckeerie.desc1": "During a gruesome battle, this Golduck snapped, and drove the Quick Claw it was holding into its chest. Its health dropped to zero, but instead of fainting, it got back up with a desire to continue fighting.",
+  
   "cobblemon.species.unowneerie.desc1": "These red-eyed spirits are not true Unown, but are nicknamed Vulture Unown. They spell out promises of safety, but their messages are lies. They invade corpses and puppeteer them from within, watching through the body’s empty eyes.",
+  "cobblemon.species.unowneerie.desc2": "Their letters promise safety, luring victims into trusting them. The promise is a lie. Gathered inside a corpse, they puppeteer its remains and swarm from its wounds and empty eye sockets.",
+
   "cobblemon.species.whitehand.name": "White-Hand",
   "cobblemon.species.whitehand.desc1": "A decaying hand said to appear inside Pokémon Tower. Its image contains far more detail than the original games should have been capable of displaying.",
   "cobblemon.species.whitehand.desc2": "Viewing its attack animation causes nausea and violent illness. Those who survive still feel cold fingers resting on their shoulder long after the screen goes dark.",
+  
   "cobblemon.species.shaderu.name": "Shaderu",
   "cobblemon.species.shaderu.desc1": "Shaderu is a spirit that shrouds itself in a dark cloud made of damned souls. It normally remains invisible to mortal eyes, but can be called forward by great sacrifice.",
   "cobblemon.species.shaderu.desc2": "Shaderu follows hordes of zombies in order to feed on their pain, but when it gets tired it will retreat to mass graveyards to rest. Some say that if you walk into a graveyard and feel a freezing chill down your spine, it's a sign of Shaderu being present.",
-  "item.cobblepastas.mist_stone": "Mist Stone",
-  "block.cobblepastas.mist_stone_ore": "Mist Stone Ore",
-  "block.cobblepastas.deepslate_mist_stone_ore": "Deepslate Mist Stone Ore",
+
   "cobblemon.species.rainy.name": "Rainer",
   "cobblemon.species.rainy.subtitle": "The Eon Pokémon",
   "cobblemon.species.rainy.desc1": "A Blastoise forced to evolve by the Mist Stone despite having no natural evolution remaining. The transformation produced a form that should not exist.",
   "cobblemon.species.rainy.desc2": "Rainer hears voices calling from far beneath the water but cannot yet answer them. They promise that another evolution will open the Abyss.",
+  
   "cobblemon.species.millenium.name": "Millenium",
   "cobblemon.species.millenium.subtitle": "The Eon Pokémon",
   "cobblemon.species.millenium.desc1": "A second Mist Stone forces Rainer’s impossible evolution to continue. Millenium loses both eyes as exposed flesh begins spreading across its chest and replacing parts of its shell.",
   "cobblemon.species.millenium.desc2": "It no longer needs sight. Voices from the depths guide it toward weaker Pokémon, which lose all strength when Millenium opens the Abyss.",
+  
   "cobblemon.species.ruin.name": "Ruin",
   "cobblemon.species.ruin.subtitle": "The Eon Pokémon",
   "cobblemon.species.ruin.desc1": "A third Mist Stone forces Millenium into its final evolution. Ruin’s body is riddled with empty holes while its shell and limbs dissolve into a bright pink distortion.",
   "cobblemon.species.ruin.desc2": "The voices beneath the water have gone silent. They no longer call to Ruin because they now speak through it. Weaker Pokémon standing before Ruin are swallowed by the Abyss before they can cry out.",
-  "item.cobblepastas.convergence_stone": "Convergence Stone",
-  "item.cobblepastas.cycle_stone": "Cycle Stone",
-  "cobblemon.ability.amalgamabsorption": "Amalgam Absorption",
-  "cobblemon.ability.amalgamabsorption.desc": "On switching in, restores 30% HP and changes type to match its first move. On switching out, the replacement loses 30% HP.",
-  "cobblemon.battle.heal.amalgamabsorption": "%1$s's Amalgam Absorption restored its HP!",
-  "cobblemon.battle.damage.amalgamabsorption": "%1$s's HP was absorbed by Amalgam Absorption!",
+  
   "cobblemon.species.amalgameon.name": "Amalgameon",
   "cobblemon.species.amalgameon.desc1": "A strange fusion containing traits from every known Eeveelution.",
   "cobblemon.species.amalgameon.desc2": "Its unstable body shifts type to match the first move it uses after switching in.",
+  
   "cobblemon.species.panopteon.name": "Panopteon",
   "cobblemon.species.panopteon.desc1": "Panopteon’s central eye observes every path evolution could have taken. The bodies surrounding it are not separate creatures, but discarded possibilities pulled into a single form.",
   "cobblemon.species.panopteon.desc2": "Trainers who meet its gaze remember lives they never lived and choices they never made.",
   "cobblemon.species.panopteon.subtitle": "The Cycle Pokémon",
+  
   "cobblemon.species.feralisleep.name": "Feralisleep",
   "cobblemon.species.feralisleep.desc1": "A Croconaw exposed to a Mist Stone fell into a sleep from which it never woke. Its body continued evolving while its mind remained trapped in a nightmare.",
   "cobblemon.species.feralisleep.desc2": "Though its eyes stay closed, it hunts by sensing ripples and heartbeats. Anyone sleeping nearby dreams of sinking into deep, lightless water.",
-  "cobblemon.ability.donotwake": "Do Not Wake",
-  "cobblemon.ability.donotwake.desc": "The first time it enters battle, it falls asleep and raises its Defence by one stage. It cannot activate again during that battle.",
-  "item.cobblepastas.glitched_item": "[][]",
+
   "cobblemon.species.amalgameon-mega.name": "Mega Amalgameon",
   "cobblemon.species.amalgameon-mega.desc1": "Mega Amalgameon’s central eye observes every path evolution could have taken. The bodies surrounding it are not separate creatures, but discarded possibilities pulled into a single form.",
   "cobblemon.species.amalgameon-mega.desc2": "Trainers who meet its gaze remember lives they never lived and choices they never made.",
-  "cobblemon.ability.amalgamshift": "Amalgam Shift",
-  "cobblemon.ability.amalgamshift.desc": "After Mega Amalgameon finishes its move, changes to a random different single type.",
-  "cobblemon.pokedex.info.form.amalgameon": "Amalgameon",
-  "cobblemon.pokedex.info.form.amalgameon-mega": "Mega Amalgameon",
-  "cobblemon.battle.activate.amalgamshift": "Amalgam Shift changed its type!",
-  "cobblemon.move.serratedstrike": "Serrated Strike",
-  "cobblemon.move.serratedstrike.desc": "Strikes with a jagged edge. Has a 30% chance to inflict Bleed.",
-  "cobblemon.move.tearopen": "Tear Open",
-  "cobblemon.move.tearopen.desc": "Tears at the target. Has a 20% chance to inflict Bleed, or turns existing Bleed into Hemorrhage.",
-  "cobblemon.move.openwound": "Open Wound",
-  "cobblemon.move.openwound.desc": "Opens a severe wound on the target, inflicting Hemorrhage.",
-  "cobblemon.move.rupture": "Rupture",
-  "cobblemon.move.rupture.desc": "Attacks an existing wound. Its power doubles against a target with Bleed or Hemorrhage.",
-  "cobblemon.move.crimsoncurrent": "Crimson Current",
-  "cobblemon.move.crimsoncurrent.desc": "Strikes first with a rushing current. Has a 20% chance to inflict Bleed.",
-  "cobblemon.move.bloodsiphon": "Blood Siphon",
-  "cobblemon.move.bloodsiphon.desc": "Drains half the damage dealt as HP. Its power increases against a target with Bleed or Hemorrhage.",
-  "cobblemon.move.cruelstrike": "Cruel Strike",
-  "cobblemon.move.cruelstrike.desc": "Strikes the target viciously. Has a 10% chance to inflict Bleed.",
+  
   "cobblemon.species.pastahombone.name": "Hombone",
   "cobblemon.species.pastahombone.desc1": "It absorbs the force of blows and stores that power within its claw. It can then unleash that energy by snapping its claw shut.",
   "cobblemon.species.pastahombone.desc2": "Hombone appeared out of nowhere when the zombie infection began, and seems to be one of the few Pokémon immune to it.",
+  
   "cobblemon.species.pastahombeast.name": "Hombeast",
   "cobblemon.species.pastahombeast.desc1": "The evolution granted it a second claw, allowing it to resonate the absorbed energy through its body seamlessly.",
   "cobblemon.species.pastahombeast.desc2": "Its sturdy body, twin claws, and immunity to infection make it a great companion to fight against the zombie horde.",
+ 
   "cobblemon.species.hemogeone.name": "Hemogeone",
   "cobblemon.species.hemogeone.desc1": "Its body can no longer produce blood. It drains other Pokémon to refill the bags on its back. Empty bags leave it too weak to hunt.",
   "cobblemon.species.hemogeone.desc2": "It still recognises the Trainer who raised it as an Umbreon. Even when starving, it refuses to feed on them.",
-  "cobblemon.ui.pokedex.info.form.amalgameon": "",
-  "cobblemon.ui.pokedex.info.form.amalgameon-mega": "Mega Amalgameon",
-  "cobblemon.move.bloodyspray": "Bloody Spray",
-  "cobblemon.move.bloodyspray.desc": "The user sacrifices 25% of its current HP to deal the same amount of damage to the target.",
-  "cobblemon.species.staryu.form.eerie": "Eerie",
+
   "cobblemon.species.staryueerie.desc1": "These sea stars return the gaze of anyone who observes them. Their watchful eyes suggest a curiosity as strong as our own.",
   "cobblemon.species.staryueerie.desc2": "Even beneath dark ocean waters, its eye follows movement nearby. It stays motionless until the observer turns away.",
-  "cobblemon.species.starmie.form.eerie": "Eerie",
+  
   "cobblemon.species.starmieeerie.desc1": "Its eerie beauty draws the attention of sailors. Once it chooses someone to watch over, it never seems to look away.",
   "cobblemon.species.starmieeerie.desc2": "Its eye darts between passing shadows while its body remains still. Trainers learn to respect the trust it places in them.",
+ 
   "cobblemon.species.claydolith.name": "Claydolith",
   "cobblemon.species.claydolith.desc1": "These towering Pokémon are Claydol that were carved to be defenders for ancient temples and burial sites. Some Claydolith are made of multiple Claydol, but the strongest Claydolith are expertly carved from only one Claydol.",
   "cobblemon.species.claydolith.desc2": "It's always recommended to avoid wild Claydolith. Once you get close, your mind is bombarded by nightmares and visions. There sits a giant Claydolith in a hidden in section Hoenn's desert. It's surrounded by mummified corpses, both human and Pokémon. Nobody wants to get near it, and those foolish enough to try end up dead, so Rangers blocked off the passage and monitor the surrounding area.",
+ 
   "cobblemon.species.parafester.name": "Parafester",
   "cobblemon.species.parafester.desc1": "Parafester is a very rare Pokémon. The first Parafester discovered was when a trainer buried their Parasect shortly after death. After 7 weeks, it emerged as a Parafester. Strangely, the Parafester seemed to have forgotten its trainer.",
   "cobblemon.species.parafester.desc2": "Parafester's newfound strength allows it to hunt bigger, medium sized Pokémon. The increase in parasitic mushrooms also increase its range of movement. Wild Parafester are much more intelligent than Parasect. Though they are rarely seen, it's recommended to never walk alone in their habitat alone.",
+  
   "cobblemon.species.heeving.name": "Heeving",
   "cobblemon.species.heeving.desc1": "A black smog rose from the sewer in Saffron City one day. When Rangers went down to figure out the issue, they found a giant Heeving. After it was captured, multiple of them had to go to the hospital from inhaling its smog.",
   "cobblemon.species.heeving.desc2": "Heeving is the result of toxic buildup inside of Weezing. When it becomes too much, the buildup leaks out as a thick tar. The tar itself can cause chemical burns if touched by non-poison types, and if ingested, it could cause internal injury or even death.",
+  
   "cobblemon.species.normadio.name": "Normadio",
   "cobblemon.species.normadio.category": "Normal Ball Pokémon",
-  "cobblemon.ui.pokedex.info.form.madio": "Normadio",
+
   "cobblemon.species.gluemadio.name": "Gluemadio",
   "cobblemon.species.gluemadio.category": "Toxic Pokémon",
-  "cobblemon.ui.pokedex.info.form.madio-gluemadio": "Gluemadio",
+
   "cobblemon.species.earthmadio.name": "Earthmadio",
   "cobblemon.species.earthmadio.category": "Earth Pokémon",
-  "cobblemon.ui.pokedex.info.form.madio-earthmadio": "Earthmadio",
+
   "cobblemon.species.bonemadio.name": "Bonemadio",
   "cobblemon.species.bonemadio.category": "Bone Road Pokémon",
-  "cobblemon.ui.pokedex.info.form.madio-bonemadio": "Bonemadio",
+
   "cobblemon.species.seamadio.name": "Seamadio",
   "cobblemon.species.seamadio.category": "Water Pokémon",
-  "cobblemon.ui.pokedex.info.form.madio-seamadio": "Seamadio",
+
   "cobblemon.species.burstmadio.name": "Burstmadio",
   "cobblemon.species.burstmadio.category": "Explosion Pokémon",
-  "cobblemon.ui.pokedex.info.form.madio-burstmadio": "Burstmadio",
+
   "cobblemon.species.treemadio.name": "Treemadio",
   "cobblemon.species.treemadio.category": "Grass Pokémon",
-  "cobblemon.ui.pokedex.info.form.madio-treemadio": "Treemadio",
+
   "cobblemon.species.aeromadio.name": "Aeromadio",
   "cobblemon.species.aeromadio.category": "Blitz Pokémon",
-  "cobblemon.ui.pokedex.info.form.madio-aeromadio": "Aeromadio",
+
   "cobblemon.species.blastmadio.name": "Blastmadio",
   "cobblemon.species.blastmadio.category": "GigaExplode Pokémon",
-  "cobblemon.ui.pokedex.info.form.blastmadio": "",
+  "cobblemon.species.blastmadio.desc1": "Blastmadio is a more efficient evolution of Burstmadio, the only Madio with evolutionary capabilities. It is extremely volatile, and will explode from sudden environmental changes unless a Seamadio is around to cool it off.",
+  
   "cobblemon.species.kingmadio.name": "Kingmadio",
   "cobblemon.species.kingmadio.category": "Deathless Pokémon",
-  "cobblemon.ui.pokedex.info.form.kingmadio": "",
-  "cobblemon.species.madio.desc1": "The Madio family are a cave-dwelling species of aggressive Pokemon. Their various forms are all proficient in different things, and use those proficiencies to help each other hunt and survive. Any attempt to catch a Madio should be done carefully, as they are never found alone.",
   "cobblemon.species.kingmadio.desc1": "King Madio is the patriarch of the Madio family. They are related to each other, but King Madio is significantly stronger and smarter. A King Madio can look over dozens of smaller Madios.",
-  "cobblemon.species.blastmadio.desc1": "Blastmadio is a more efficient evolution of Burstmadio, the only Madio with evolutionary capabilities. It is extremely volatile, and will explode from sudden environmental changes unless a Seamadio is around to cool it off.",
+
   "cobblemon.species.madio.name": "Madio",
-  "cobblemon.pokedex.variation.ghostform": "Form",
-  "cobblemon.ui.pokedex.info.form.ghost-greater": "Greater",
-  "cobblemon.ui.pokedex.info.form.ghost-lesser": "Lesser",
-  "cobblemon.ui.pokedex.info.form.staryu-eerie": "Eerie",
-  "cobblemon.ui.pokedex.info.form.starmie-eerie": "Eerie",
-  "cobblemon.ui.pokedex.info.form.staryu": "Normal",
-  "cobblemon.ui.pokedex.info.form.umbreon": "Normal",
-  "cobblemon.ui.pokedex.info.form.umbreon-eerie": "Eerie",
-  "cobblemon.ui.pokedex.info.form.golduck": "Normal",
-  "cobblemon.ui.pokedex.info.form.golduck-eerie": "Eerie",
-  "cobblemon.ui.pokedex.info.form.paras": "Normal",
-  "cobblemon.ui.pokedex.info.form.paras-eerie": "Eerie",
-  "cobblemon.ui.pokedex.info.form.scyther": "Normal",
-  "cobblemon.ui.pokedex.info.form.scyther-eerie": "Eerie",
-  "cobblemon.ui.pokedex.info.form.ditto": "Normal",
-  "cobblemon.ui.pokedex.info.form.ditto-eerie": "Eerie",
-  "cobblemon.ui.pokedex.info.form.unown": "Normal",
-  "cobblemon.ui.pokedex.info.form.unown-eerie": "Eerie Unown",
-  "cobblemon.ui.pokedex.info.form.starmie": "Normal",
-  "cobblemon.battle.heal.bagitemrefined_flesh": "It restored some of the Pokémon’s HP!",
+  "cobblemon.species.madio.desc1": "The Madio family are a cave-dwelling species of aggressive Pokemon. Their various forms are all proficient in different things, and use those proficiencies to help each other hunt and survive. Any attempt to catch a Madio should be done carefully, as they are never found alone.",
+
   "cobblemon.species.shinto.name": "Shinto",
   "cobblemon.species.shinto-shitno.name": "Shitno",
   "cobblemon.species.shinto.desc1": "SHINTO IS REAL POKÉMON! NOT BOOTLEG! SHINTO VERY STRONG! COME PLAY WITH SHINTO!",
   "cobblemon.species.shinto.desc2": "This strange imitation of Hypno comes from a bootleg game. Its cheerful face conceals an encounter that players were never meant to win.",
   "cobblemon.species.shinto-shitno.desc1": "Players nicknamed it Shitno because its battle was impossible to beat. Those who bypassed the game’s limits discovered what hid behind its smile.",
   "cobblemon.species.shinto-shitno.desc2": "When the rules are broken, Shinto reveals a distorted, monstrous body. Its fury corrupts the world around it as it accuses the player of cheating.",
-  "cobblemon.ability.youcheated": "You Cheated!",
-  "cobblemon.ability.youcheated.desc": "After surviving a super-effective hit from an opponent, Shinto transforms into Shitno until the battle ends.",
-  "cobblemon.ui.pokedex.info.form.shinto": "Shinto",
-  "cobblemon.ui.pokedex.info.form.shinto-shitno": "Shitno",
-  "cobblemon.ability.myrules": "My Rules",
-  "cobblemon.ability.myrules.desc": "While this Pokémon is active, opponents cannot recover HP through moves, held items, or abilities. Medicine still works.",
-  "cobblemon.ability.gathering": "Gathering",
-  "cobblemon.ability.gathering.desc": "At level 20 or higher, joins a horde above 25% HP. Returns to solo form at 25% HP or less.",
-  "cobblemon.ui.pokedex.info.form.unown-eeriehorde": "Eerie Horde",
-  "cobblemon.battle.activate.myrules": "%1$s’s Rules prevented healing!",
-  "cobblemon.battle.heal.possession": "%1$s regained health through Possession!",
-  "cobblemon.ability.possession": "Possession",
-  "cobblemon.ability.possession.desc": "Restores HP equal to one eighth of damage dealt. At 25% HP or less, the horde disperses.",
-  "cobblemon.species.unowneerie.desc2": "Their letters promise safety, luring victims into trusting them. The promise is a lie. Gathered inside a corpse, they puppeteer its remains and swarm from its wounds and empty eye sockets.",
+  
   "cobblemon.species.purin.name": "Purin",
   "cobblemon.species.purin.desc": "Its lullaby sounds familiar, yet those who hear it feel strangely uneasy. Once its audience falls asleep, Purin stops singing and watches them with unblinking red eyes. Some who wake claim they could still hear its song in their dreams, even though it had fallen silent long before.",
+  
   "cobblemon.species.lostcelebi.name": "Celebi",
   "cobblemon.species.lostcelebi.desc": "Half of its body is missing, yet it continues to hover as though nothing has changed. Its faint song echoes through otherwise silent places. Some believe it wanders through time searching for what it lost, while others fear its melody marks the end of their own journey.",
-  "cobblemon.ability.sacrilege": "Sacrilege",
-  "cobblemon.ability.sacrilege.desc": "Slicing moves deal 30% more damage to Legendary and Mythical Pokémon.",
-  "cobblemon.ability.forbiddensequence": "Forbidden Sequence",
-  "cobblemon.ability.forbiddensequence.desc": "Damaging hits gain 25% power when their type differs from this Pokémon’s previous hit against that target. Switching clears the mark.",
-  "cobblemon.ability.vengeful": "Vengeful",
-  "cobblemon.ability.vengeful.desc": "Holding an Everstone raises Attack and Sp. Atk by one stage on entering battle.",
-  "cobblemon.ability.gloomychoir": "Gloomy Choir",
-  "cobblemon.ability.gloomychoir.desc": "Silences other Pokémon’s sound moves. Its own damaging sound moves gain 20% power, but it cannot use Sing.",
-  "cobblemon.ability.buriedreflex": "Buried Reflex",
-  "cobblemon.ability.buriedreflex.desc": "Has a 50% chance to move first within its priority bracket. Does not stack with Quick Claw.",
-  "cobblemon.ability.finalhour": "Final Hour",
-  "cobblemon.ability.finalhour.desc": "Damaging moves gain 30% power while its own Perish Song countdown is active.",
-  "cobblemon.ability.partinggrin": "Parting Grin",
-  "cobblemon.ability.partinggrin.desc": "Once per battle, being knocked out by an opposing attack prevents its attacker from recovering HP until it switches out.",
+
+  "cobblemon.species.staryu.form.eerie": "Eerie",
+
+  "cobblemon.species.starmie.form.eerie": "Eerie",
+
   "cobblemon.species.oni.name": "Oni",
   "cobblemon.species.oni.desc1": "After Team Rocket failed to clone Mew, a third party picked up the pieces and created Oni in a mountain-side lab on Mount Silver. Oni has no sight, minimal intelligence, and an inability to communicate with either human or Pokémon.",
   "cobblemon.species.oni.desc2": "When Oni escaped, the labs communications fell silent for 2 weeks, and a search party was sent to investigate. The party found that every scientist had disappeared, all except for one, who was found decapitated with hundreds of smaller bites along the torso. Oni was nowhere to be found, the only lead being a trail of blood leading to a nearby cavern.",
-  "cobblemon.battle.cant.gloomychoir": "%1$s cannot use %2$s because of Gloomy Choir!",
-  "cobblemon.battle.cant.partinggrin": "%1$s cannot use %2$s because of Parting Grin!",
-  "cobblemon.battle.start.partinggrin": "%1$s cannot recover HP because of Parting Grin!",
-  "cobblemon.battle.activate.buriedreflex": "%1$s can act faster than normal, thanks to its Buried Reflex!",
-  "cobblemon.battle.cant.dread": "%1$s is too frightened to use %2$s because of Dread!",
+
   "cobblemon.species.hellbell.name": "Hell Bell",
   "cobblemon.species.hellbell.desc": "Once it chooses a Trainer, Hell Bell refuses to leave their side. Its slow tolling guides them toward its former master, where a seemingly harmless request seals a terrible bargain. Those who surrender their true name are said to lose ownership of their very soul.",
+
+  "cobblemon.species.lullabyhypno.name": "Hypno",
+  "cobblemon.species.lullabyhypno.desc": "",
+
+
+     // Forms
+
+  
+  
+  "cobblemon.pokedex.variation.ghostform": "Form",
+  "cobblemon.ui.pokedex.info.form.ghost-greater": "Greater",
+  "cobblemon.ui.pokedex.info.form.ghost-lesser": "Lesser",
+  
+  "cobblemon.ui.pokedex.info.form.eerie": "Eerie",
+
+  "cobblemon.ui.pokedex.info.form.starmie": "Normal",
+  "cobblemon.ui.pokedex.info.form.starmie-eerie": "Eerie",
+
+  "cobblemon.ui.pokedex.info.form.staryu": "Normal",
+  "cobblemon.ui.pokedex.info.form.staryu-eerie": "Eerie",
+
+  "cobblemon.ui.pokedex.info.form.umbreon": "Normal",
+  "cobblemon.ui.pokedex.info.form.umbreon-eerie": "Eerie",
+  
+  "cobblemon.ui.pokedex.info.form.golduck": "Normal",
+  "cobblemon.ui.pokedex.info.form.golduck-eerie": "Eerie",
+
+  "cobblemon.ui.pokedex.info.form.paras": "Normal",
+  "cobblemon.ui.pokedex.info.form.paras-eerie": "Eerie",
+
+  "cobblemon.ui.pokedex.info.form.scyther": "Normal",
+  "cobblemon.ui.pokedex.info.form.scyther-eerie": "Eerie",
+  
+  "cobblemon.ui.pokedex.info.form.ditto": "Normal",
+  "cobblemon.ui.pokedex.info.form.ditto-eerie": "Eerie",
+
+  "cobblemon.ui.pokedex.info.form.unown": "Normal",
+  "cobblemon.ui.pokedex.info.form.unown-eerie": "Eerie Unown",
+  "cobblemon.ui.pokedex.info.form.unown-eeriehorde": "Eerie Horde",
+
+  "cobblemon.ui.pokedex.info.form.madio": "Normadio",
+  "cobblemon.ui.pokedex.info.form.madio-gluemadio": "Gluemadio",
+  "cobblemon.ui.pokedex.info.form.madio-earthmadio": "Earthmadio",
+  "cobblemon.ui.pokedex.info.form.madio-bonemadio": "Bonemadio",
+  "cobblemon.ui.pokedex.info.form.madio-seamadio": "Seamadio",
+  "cobblemon.ui.pokedex.info.form.madio-burstmadio": "Burstmadio",
+  "cobblemon.ui.pokedex.info.form.madio-treemadio": "Treemadio",
+  "cobblemon.ui.pokedex.info.form.madio-aeromadio": "Aeromadio",
+  "cobblemon.ui.pokedex.info.form.blastmadio": "",
+  "cobblemon.ui.pokedex.info.form.kingmadio": "",
+
+  "cobblemon.ui.pokedex.info.form.shinto": "Shinto",
+  "cobblemon.ui.pokedex.info.form.shinto-shitno": "Shitno",
+
+  "cobblemon.pokedex.info.form.amalgameon": "Amalgameon",
+  "cobblemon.pokedex.info.form.amalgameon-mega": "Mega Amalgameon",
+  "cobblemon.ui.pokedex.info.form.amalgameon": "",
+  "cobblemon.ui.pokedex.info.form.amalgameon-mega": "Mega Amalgameon",
+
+
+      // Abilities and Moves
+
+  "cobblemon.move.glitchmulti": "÷⇒ ßi ßi ßi",
+  "cobblemon.move.glitchmulti.desc": "÷⇒ ßi ßi ßi… 2×? 3×? 4×? 5×? DΛTΛ//RUPT",
+
+  "cobblemon.move.glitchdefence": ":î:Â:Â:Â:",
+  "cobblemon.move.glitchdefence.desc": ":î:Â:Â:Â: [DΞF++] CØRR//UPT 0x??",
+
+  "cobblemon.move.glitchcharge": "ÞLãMê→",
+  "cobblemon.move.glitchcharge.desc": "ÞLãMê→ F1RΞ//RUSH ↑SPD ↓HP… ERR_0x25",
+ 
+  "cobblemon.move.abyss": "Abyss",
+  "cobblemon.move.abyss.desc": "Down in the depths. They are waiting for your presence.",
+  "cobblemon.battle.activate.abyss": "%1$s was claimed by the abyss!",
+  "cobblemon.battle.fail.abyss": "Its will is too strong.",
+
+  "cobblemon.move.serratedstrike": "Serrated Strike",
+  "cobblemon.move.serratedstrike.desc": "Strikes with a jagged edge. Has a 30% chance to inflict Bleed.",
+
+  "cobblemon.move.tearopen": "Tear Open",
+  "cobblemon.move.tearopen.desc": "Tears at the target. Has a 20% chance to inflict Bleed, or turns existing Bleed into Hemorrhage.",
+
+  "cobblemon.move.openwound": "Open Wound",
+  "cobblemon.move.openwound.desc": "Opens a severe wound on the target, inflicting Hemorrhage.",
+
+  "cobblemon.move.rupture": "Rupture",
+  "cobblemon.move.rupture.desc": "Attacks an existing wound. Its power doubles against a target with Bleed or Hemorrhage.",
+
+  "cobblemon.move.crimsoncurrent": "Crimson Current",
+  "cobblemon.move.crimsoncurrent.desc": "Strikes first with a rushing current. Has a 20% chance to inflict Bleed.",
+
+  "cobblemon.move.bloodsiphon": "Blood Siphon",
+  "cobblemon.move.bloodsiphon.desc": "Drains half the damage dealt as HP. Its power increases against a target with Bleed or Hemorrhage.",
+
+  "cobblemon.move.cruelstrike": "Cruel Strike",
+  "cobblemon.move.cruelstrike.desc": "Strikes the target viciously. Has a 10% chance to inflict Bleed.",
+
+  "cobblemon.move.bloodyspray": "Bloody Spray",
+  "cobblemon.move.bloodyspray.desc": "The user sacrifices 25% of its current HP to deal the same amount of damage to the target.",
+
+
+  "cobblemon.ability.dread": "Dread",
+  "cobblemon.ability.dread.desc": "Opposing Pokémon have a 25% chance to become too frightened to move when attempting an attack.",
+  "cobblemon.battle.cant.dread": "%1$s is too frightened to use %2$s because of Dread!",
+
+  "cobblemon.ability.somethingbelow": "Something Below",
+  "cobblemon.ability.somethingbelow.desc": "Physical moves cost a little of the Pokémon’s life. Very rarely, something below restores its HP instead.",
+  "cobblemon.battle.damage.somethingbelow": "Something Below drained some of %1$s’s life!",
+  "cobblemon.battle.heal.somethingbelow": "Something Below gave something back to %1$s...",
+
+  "cobblemon.ability.glitchedstatic": "÷⇒ :î:Â ßi//0x??",
+  "cobblemon.ability.glitchedstatic.desc": "CØNTΛCT//DΛTΛ BRΞΛCH… STΛTUS_0x??",
+
+  "cobblemon.ability.amalgamabsorption": "Amalgam Absorption",
+  "cobblemon.ability.amalgamabsorption.desc": "On switching in, restores 30% HP and changes type to match its first move. On switching out, the replacement loses 30% HP.",
+  "cobblemon.battle.heal.amalgamabsorption": "%1$s's Amalgam Absorption restored its HP!",
+  "cobblemon.battle.damage.amalgamabsorption": "%1$s's HP was absorbed by Amalgam Absorption!",
+
+  "cobblemon.ability.donotwake": "Do Not Wake",
+  "cobblemon.ability.donotwake.desc": "The first time it enters battle, it falls asleep and raises its Defence by one stage. It cannot activate again during that battle.",
+
+  "cobblemon.ability.amalgamshift": "Amalgam Shift",
+  "cobblemon.ability.amalgamshift.desc": "After Mega Amalgameon finishes its move, changes to a random different single type.",
+  "cobblemon.battle.activate.amalgamshift": "Amalgam Shift changed its type!",
+
+  "cobblemon.ability.youcheated": "You Cheated!",
+  "cobblemon.ability.youcheated.desc": "After surviving a super-effective hit from an opponent, Shinto transforms into Shitno until the battle ends.",
+  
+  "cobblemon.ability.myrules": "My Rules",
+  "cobblemon.ability.myrules.desc": "While this Pokémon is active, opponents cannot recover HP through moves, held items, or abilities. Medicine still works.",
+  "cobblemon.battle.activate.myrules": "%1$s’s Rules prevented healing!",
+
+  "cobblemon.ability.gathering": "Gathering",
+  "cobblemon.ability.gathering.desc": "At level 20 or higher, joins a horde above 25% HP. Returns to solo form at 25% HP or less.",
+
+  "cobblemon.ability.possession": "Possession",
+  "cobblemon.ability.possession.desc": "Restores HP equal to one eighth of damage dealt. At 25% HP or less, the horde disperses.",
+  "cobblemon.battle.heal.possession": "%1$s regained health through Possession!",
+
+  "cobblemon.ability.sacrilege": "Sacrilege",
+  "cobblemon.ability.sacrilege.desc": "Slicing moves deal 30% more damage to Legendary and Mythical Pokémon.",
+  
+  "cobblemon.ability.forbiddensequence": "Forbidden Sequence",
+  "cobblemon.ability.forbiddensequence.desc": "Damaging hits gain 25% power when their type differs from this Pokémon’s previous hit against that target. Switching clears the mark.",
+  
+  "cobblemon.ability.vengeful": "Vengeful",
+  "cobblemon.ability.vengeful.desc": "Holding an Everstone raises Attack and Sp. Atk by one stage on entering battle.",
+  
+  "cobblemon.ability.gloomychoir": "Gloomy Choir",
+  "cobblemon.ability.gloomychoir.desc": "Silences other Pokémon’s sound moves. Its own damaging sound moves gain 20% power, but it cannot use Sing.",
+  "cobblemon.battle.cant.gloomychoir": "%1$s cannot use %2$s because of Gloomy Choir!",
+
+  "cobblemon.ability.buriedreflex": "Buried Reflex",
+  "cobblemon.ability.buriedreflex.desc": "Has a 50% chance to move first within its priority bracket. Does not stack with Quick Claw.",
+  "cobblemon.battle.activate.buriedreflex": "%1$s can act faster than normal, thanks to its Buried Reflex!",
+
+  "cobblemon.ability.finalhour": "Final Hour",
+  "cobblemon.ability.finalhour.desc": "Damaging moves gain 30% power while its own Perish Song countdown is active.",
+  
+  "cobblemon.ability.partinggrin": "Parting Grin",
+  "cobblemon.ability.partinggrin.desc": "Once per battle, being knocked out by an opposing attack prevents its attacker from recovering HP until it switches out.",
+  "cobblemon.battle.cant.partinggrin": "%1$s cannot use %2$s because of Parting Grin!",
+  "cobblemon.battle.start.partinggrin": "%1$s cannot recover HP because of Parting Grin!",
+
   "cobblemon.ability.deathtoll": "Death Toll",
   "cobblemon.ability.deathtoll.desc": "After taking a physical hit, this Pokémon’s next damaging move deals 25% more damage. The effect does not stack and ends when it switches out.",
   "cobblemon.battle.activate.deathtoll": "%1$s’s Death Toll empowered its next attack!",
-  "cobblemon.species.lullabyhypno.name": "Hypno",
-  "cobblemon.species.lullabyhypno.desc": ""
+
+      // Items and Blocks
+
+  "itemGroup.cobblepastas": "Cobblepastas",
+
+  "item.cobblepastas.honeyberry_wrap": "Honeyberry Wrap",
+  "honeyberry_wrap": "Honeyberry Wrap",
+  "item.cobblepastas.honeyberry_wrap.tooltip.cure": "Cures Bleed or Hemorrhage",
+  "item.cobblepastas.honeyberry_wrap.tooltip.heal": "Restores 1/12 of max HP",
+  "cobblemon.battle.heal.bagitemhoneyberrywrap": "It restored some of the Pokémon's HP!",
+
+  "item.cobblepastas.corrupted_fossil": "Corrupted Fossil",
+
+  "item.cobblepastas.reds_cap": "Red's Cap",
+
+  "item.cobblepastas.mist_stone": "Mist Stone",
+
+  "cobblemon.battle.heal.bagitemrefined_flesh": "It restored some of the Pokémon’s HP!",
+  
+  "item.cobblepastas.convergence_stone": "Convergence Stone",
+
+  "item.cobblepastas.cycle_stone": "Cycle Stone",
+
+  "item.cobblepastas.glitched_item": "[][]",
+
+  "block.cobblepastas.mist_stone_ore": "Mist Stone Ore",
+  "block.cobblepastas.deepslate_mist_stone_ore": "Deepslate Mist Stone Ore",
+
+      // Status and Effects
+
+  "cobblemon.ui.status.bld": "BLD",
+  "cobblemon.battle.damage.bld": "%1$s was hurt by bleeding!",
+  "cobblemon.battle.damage.bleedstrain": "%1$s's bleeding worsened after its physical move!",
+  "cobblemon.battle.activate.bleedpause": "The bleeding persists...",
+  "cobblemon.status.bleed.apply": "%1$s began bleeding!",
+  "cobblemon.status.bleed.remove": "%1$s's bleeding stopped!",
+
+  "cobblemon.ui.status.hmg": "HMG",
+  "cobblemon.battle.damage.hmg": "%1$s was hurt by hemorrhaging!",
+  "cobblemon.battle.damage.hemorrhagestrain": "%1$s's hemorrhaging worsened after its physical move!",
+  "cobblemon.battle.activate.hemorrhagepause": "The hemorrhaging persists...",
+  "cobblemon.status.hemorrhage.apply": "%1$s is hemorrhaging!",
+  "cobblemon.status.hemorrhage.remove": "%1$s's hemorrhaging stopped!"
+
+
 }
