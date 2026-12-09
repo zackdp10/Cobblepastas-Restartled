@@ -1,9 +1,17 @@
-
 {
   "portraitScale": 1.8,
-  "portraitTranslation": [ -0.2, 0.4, 0 ],
-  "profileScale": 1.2,
-  "profileTranslation": [ 0, 0.8, 0 ],
+  "portraitTranslation": [
+    -0.2,
+    0.4,
+    0
+  ],
+  "profileScale": 1,
+  "profileTranslation": [
+    -0.1,
+    1,
+    0
+  ],
+  "rootBone": "xtwothree",
   "poses": {
     "standing": {
       "poseName": "standing",
@@ -15,26 +23,41 @@
         "PROFILE"
       ],
       "animations": [
-        "bedrock(xthreetwo_retro, ground_idle)"
+        "q.bedrock('xthreetwo_retro', 'ground_idle')"
       ]
     },
     "walking": {
       "poseName": "walking",
       "transformTicks": 10,
-      "poseTypes": [ "WALK" ],
-      "animations": [ "bedrock(xthreetwo_retro, ground_idle)" ]
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('xthreetwo_retro', 'ground_idle')"
+      ]
     },
     "hover": {
       "poseName": "hover",
       "transformTicks": 10,
-      "poseTypes": [ "HOVER" ],
-      "animations": [ "bedrock(xthreetwo_retro, ground_idle)" ]
+      "poseTypes": [
+        "HOVER"
+      ],
+      "animations": [
+        "q.bedrock('xthreetwo_retro', 'ground_idle')"
+      ]
     },
     "fly": {
       "poseName": "fly",
       "transformTicks": 10,
-      "poseTypes": [ "FLY" ],
-      "animations": [ "bedrock(xthreetwo_retro, ground_idle)" ]
+      "poseTypes": [
+        "FLY"
+      ],
+      "animations": [
+        "q.bedrock('xthreetwo_retro', 'ground_idle')"
+      ]
     }
+  },
+  "animations": {
+    "cry": "q.bedrock_primary('xthreetwo_retro', 'cry', q.curve('symmetrical_wide'), q.exclude_labels('all'))"
   }
 }

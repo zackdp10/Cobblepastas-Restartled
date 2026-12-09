@@ -228,7 +228,7 @@
     "sounds": [
       {
         "name": "cobblemon:pokemon/x32763/x32763_cry",
-        "volume": 0.8
+        "volume": 0.2
       }
     ]
   },
@@ -236,7 +236,7 @@
     "sounds": [
       {
         "name": "cobblemon:pokemon/x32763/x32763_cry",
-        "volume": 0.8
+        "volume": 0.2
       }
     ]
   },
