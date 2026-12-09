@@ -1,10 +1,10 @@
 {
   "animations": {
-    "cry": "q.bedrock_primary('oldpastamissingno', 'cry', q.curve('symmetrical_wide'), q.exclude_labels('all'))",
-    "faint": "q.bedrock_primary('oldpastamissingno', 'faint', q.curve('one'))",
-    "physical": "q.bedrock_primary('oldpastamissingno', 'physical', q.curve('symmetrical_wide'))",
-    "recoil": "q.bedrock_stateful('oldpastamissingno', 'recoil')",
-    "special": "q.bedrock_primary('oldpastamissingno', 'special', q.curve('symmetrical_wide'))"
+    "cry": "q.bedrock_primary('pastamissingno_retro', 'cry', q.curve('symmetrical_wide'), q.exclude_labels('all'))",
+    "faint": "q.bedrock_primary('pastamissingno_retro', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('pastamissingno_retro', 'physical', q.curve('symmetrical_wide'))",
+    "recoil": "q.bedrock_stateful('pastamissingno_retro', 'recoil')",
+    "special": "q.bedrock_primary('pastamissingno_retro', 'special', q.curve('symmetrical_wide'))"
   },
   "portraitScale": 1,
   "portraitTranslation": [
@@ -18,7 +18,7 @@
     1.18,
     0
   ],
-  "rootBone": "oldpastamissingno",
+  "rootBone": "pastamissingno_retro",
   "poses": {
     "standing": {
       "poseName": "standing",
@@ -30,10 +30,10 @@
         "PROFILE"
       ],
       "animations": [
-        "q.bedrock('oldpastamissingno', 'ground_idle')"
+        "q.bedrock('pastamissingno_retro', 'ground_idle')"
       ],
       "quirks": [
-        "q.bedrock_quirk('oldpastamissingno', 'blink')"
+        "q.bedrock_quirk('pastamissingno_retro', 'blink')"
       ]
     },
     "walking": {
@@ -43,10 +43,10 @@
         "WALK"
       ],
       "animations": [
-        "q.bedrock('oldpastamissingno', 'ground_walk')"
+        "q.bedrock('pastamissingno_retro', 'ground_walk')"
       ],
       "quirks": [
-        "q.bedrock_quirk('oldpastamissingno', 'blink')"
+        "q.bedrock_quirk('pastamissingno_retro', 'blink')"
       ]
     },
     "hover": {
@@ -56,10 +56,10 @@
         "HOVER"
       ],
       "animations": [
-        "q.bedrock('oldpastamissingno', 'air_idle')"
+        "q.bedrock('pastamissingno_retro', 'air_idle')"
       ],
       "quirks": [
-        "q.bedrock_quirk('oldpastamissingno', 'blink')"
+        "q.bedrock_quirk('pastamissingno_retro', 'blink')"
       ]
     },
     "fly": {
@@ -69,10 +69,10 @@
         "FLY"
       ],
       "animations": [
-        "q.bedrock('oldpastamissingno', 'air_fly')"
+        "q.bedrock('pastamissingno_retro', 'air_fly')"
       ],
       "quirks": [
-        "q.bedrock_quirk('oldpastamissingno', 'blink')"
+        "q.bedrock_quirk('pastamissingno_retro', 'blink')"
       ]
     },
     "sleep": {
@@ -81,7 +81,7 @@
         "SLEEP"
       ],
       "animations": [
-        "q.bedrock('oldpastamissingno', 'sleep')"
+        "q.bedrock('pastamissingno_retro', 'sleep')"
       ],
       "namedAnimations": {
         "cry": "q.bedrock_stateful('dummy', 'cry')"

@@ -1,0 +1,49 @@
+{
+  "species": "cobblemon:ghost",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": ["pastasretro"],
+      "poser": "cobblemon:ghost_retro",
+      "model": "cobblemon:ghost_retro.geo",
+      "texture": "cobblemon:textures/pokemon/ghost/ghost_retro.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/ghost/ghost_retro_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "pastasretro"
+      ],
+      "poser": "cobblemon:ghost_retro_shiny",
+      "texture": "cobblemon:textures/pokemon/ghost/ghost_retro_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/ghost/ghost_retro_shiny_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "pastasretro"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/ghost/ghost_retro_alpha.png"
+        }
+      ]
+    }
+  ]
+}

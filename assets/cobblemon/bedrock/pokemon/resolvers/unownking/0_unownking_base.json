@@ -29,6 +29,34 @@
           "translucent": true
         }
       ]
+    },
+    {
+      "aspects": [ "pastasretro" ],
+      "poser": "cobblemon:unownking_retro",
+      "model": "cobblemon:unownking_retro.geo",
+      "texture": "cobblemon:textures/pokemon/unownking/unownking_retro.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/unownking/unownking_retro_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [ "shiny", "pastasretro" ],
+      "poser": "cobblemon:unownking_retro",
+      "model": "cobblemon:unownking_retro.geo",
+      "texture": "cobblemon:textures/pokemon/unownking/unownking_retro_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/unownking/unownking_retro_shiny_emissive.png",
+          "translucent": true
+        }
+      ]
     }
   ]
 }

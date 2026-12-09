@@ -1,0 +1,78 @@
+{
+  "head": "head",
+  "portraitScale": 1.8,
+  "portraitTranslation": [-0.5, 2.4, 0],
+  "profileScale": 0.5,
+  "profileTranslation": [-0.05, 1, 0],
+  "poses": {
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "look",
+        "bedrock(unownking_retro, ground_idle)"
+      ],
+	  "quirks": [
+  {
+    "name": "blink",
+    "animations": ["bedrock(unownking_retro, blink)"]
+  },
+  {
+    "name": "blink2",
+    "animations": ["bedrock(unownking_retro, blink2)"]
+  },
+  {
+    "name": "blink3",
+    "animations": ["bedrock(unownking_retro, blink3)"]
+  }
+]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [ "WALK" ],
+      "animations": [
+        "look",
+        "bedrock(unownking_retro, ground_walk)"
+      ],
+	  "quirks": [
+  {
+    "name": "blink",
+    "animations": ["bedrock(unownking_retro, blink)"]
+  },
+  {
+    "name": "blink2",
+    "animations": ["bedrock(unownking_retro, blink2)"]
+  },
+  {
+    "name": "blink3",
+    "animations": ["bedrock(unownking_retro, blink3)"]
+  }
+]
+    },
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "transformTicks": 20,
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "bedrock(unownking_retro, battle_idle)"
+      ],
+	  "quirks": [
+  {
+    "name": "blink",
+    "animations": ["bedrock(unownking_retro, blink)"]
+  },
+  {
+    "name": "blink2",
+    "animations": ["bedrock(unownking_retro, blink2)"]
+  },
+  {
+    "name": "blink3",
+    "animations": ["bedrock(unownking_retro, blink3)"]
+  }
+]
+    }
+  }
+}

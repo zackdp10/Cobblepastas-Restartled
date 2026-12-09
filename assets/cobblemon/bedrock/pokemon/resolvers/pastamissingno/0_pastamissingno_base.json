@@ -30,27 +30,27 @@
     },
     {
       "aspects": ["pastasretro"],
-      "poser": "cobblemon:oldpastamissingno",
-      "model": "cobblemon:oldpastamissingno.geo",
-      "texture": "cobblemon:textures/pokemon/pastamissingno/oldpastamissingno.png",
+      "poser": "cobblemon:pastamissingno_retro",
+      "model": "cobblemon:pastamissingno_retro.geo",
+      "texture": "cobblemon:textures/pokemon/pastamissingno/pastamissingno_retro.png",
       "layers": [
         {
           "name": "emissive",
           "emissive": false,
-          "texture": "cobblemon:textures/pokemon/pastamissingno/oldpastamissingno.png"
+          "texture": "cobblemon:textures/pokemon/pastamissingno/pastamissingno_retro.png"
         }
       ]
     },
     {
       "aspects": [ "shiny", "pastasretro" ],
-      "poser": "cobblemon:oldpastamissingno",
-      "model": "cobblemon:oldpastamissingno.geo",
-      "texture": "cobblemon:textures/pokemon/pastamissingno/oldpastamissingno_shiny.png",
+      "poser": "cobblemon:pastamissingno_retro",
+      "model": "cobblemon:pastamissingno_retro.geo",
+      "texture": "cobblemon:textures/pokemon/pastamissingno/pastamissingno_retro_shiny.png",
       "layers": [
         {
           "name": "emissive",
           "emissive": false,
-          "texture": "cobblemon:textures/pokemon/pastamissingno/oldpastamissingno_shiny.png"
+          "texture": "cobblemon:textures/pokemon/pastamissingno/pastamissingno_retro_shiny.png"
         }
       ]
     },

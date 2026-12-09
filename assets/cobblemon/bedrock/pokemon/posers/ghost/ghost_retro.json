@@ -1,6 +1,6 @@
 {
   "animations": {
-    "cry": "q.bedrock_primary('ghost', 'cry', q.curve('symmetrical_wide'), q.exclude_labels('all'))"
+    "cry": "q.bedrock_primary('ghost_retro', 'cry', q.curve('symmetrical_wide'), q.exclude_labels('all'))"
   },
   "portraitScale": 2,
   "portraitTranslation": [
@@ -26,7 +26,7 @@
         "PROFILE"
       ],
       "animations": [
-        "q.bedrock('ghost', 'ground_idle')"
+        "q.bedrock('ghost_retro', 'ground_idle')"
       ]
     },
     "walking": {
@@ -36,7 +36,7 @@
         "WALK"
       ],
       "animations": [
-        "q.bedrock('ghost', 'ground_walk')"
+        "q.bedrock('ghost_retro', 'ground_walk')"
       ]
     },
     "hover": {
@@ -46,7 +46,7 @@
         "HOVER"
       ],
       "animations": [
-        "q.bedrock('ghost', 'air_idle')"
+        "q.bedrock('ghost_retro', 'air_idle')"
       ]
     },
     "fly": {
@@ -56,7 +56,7 @@
         "FLY"
       ],
       "animations": [
-        "q.bedrock('ghost', 'air_fly')"
+        "q.bedrock('ghost_retro', 'air_fly')"
       ]
     }
   }

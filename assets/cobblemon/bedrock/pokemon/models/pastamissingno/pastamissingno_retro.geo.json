@@ -3,7 +3,7 @@
 	"minecraft:geometry": [
 		{
 			"description": {
-				"identifier": "geometry.oldpastamissingno",
+				"identifier": "geometry.pastasmissingno_retro",
 				"texture_width": 128,
 				"texture_height": 128,
 				"visible_bounds_width": 3,
@@ -12,12 +12,12 @@
 			},
 			"bones": [
 				{
-					"name": "oldpastamissingno",
+					"name": "pastasmissingno_retro",
 					"pivot": [0, 0, 0]
 				},
 				{
 					"name": "body1",
-					"parent": "oldpastamissingno",
+					"parent": "pastasmissingno_retro",
 					"pivot": [0, 0, 0],
 					"cubes": [
 						{"origin": [-12, 0, -0.5], "size": [24, 8, 1], "uv": [0, 27]}
@@ -25,7 +25,7 @@
 				},
 				{
 					"name": "body2",
-					"parent": "oldpastamissingno",
+					"parent": "pastasmissingno_retro",
 					"pivot": [0, 0, 0],
 					"cubes": [
 						{"origin": [-12, 8, -0.5], "size": [24, 8, 1], "uv": [0, 18]}
@@ -33,7 +33,7 @@
 				},
 				{
 					"name": "body3",
-					"parent": "oldpastamissingno",
+					"parent": "pastasmissingno_retro",
 					"pivot": [0, 0, 0],
 					"cubes": [
 						{"origin": [-12, 16, -0.5], "size": [24, 8, 1], "uv": [0, 9]}
@@ -41,7 +41,7 @@
 				},
 				{
 					"name": "body4",
-					"parent": "oldpastamissingno",
+					"parent": "pastasmissingno_retro",
 					"pivot": [0, 0, 0],
 					"cubes": [
 						{"origin": [-12, 24, -0.5], "size": [24, 8, 1], "uv": [0, 0]}
@@ -49,7 +49,7 @@
 				},
 				{
 					"name": "body5",
-					"parent": "oldpastamissingno",
+					"parent": "pastasmissingno_retro",
 					"pivot": [0, 0, 0],
 					"cubes": [
 						{"origin": [-4, 32, -0.5], "size": [16, 8, 1], "uv": [0, 45]}
@@ -57,7 +57,7 @@
 				},
 				{
 					"name": "body6",
-					"parent": "oldpastamissingno",
+					"parent": "pastasmissingno_retro",
 					"pivot": [0, 0, 0],
 					"cubes": [
 						{"origin": [-4, 40, -0.5], "size": [16, 8, 1], "uv": [34, 36]}
@@ -65,7 +65,7 @@
 				},
 				{
 					"name": "body7",
-					"parent": "oldpastamissingno",
+					"parent": "pastasmissingno_retro",
 					"pivot": [0, 0, 0]
 				},
 				{

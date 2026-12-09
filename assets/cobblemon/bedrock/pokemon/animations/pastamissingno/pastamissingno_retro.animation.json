@@ -1,7 +1,7 @@
 {
 	"format_version": "1.8.0",
 	"animations": {
-		"animation.oldpastamissingno.air_fly": {
+		"animation.pastamissingno_retro.air_fly": {
 			"loop": true,
 			"animation_length": 1,
 			"bones": {
@@ -91,7 +91,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.special": {
+		"animation.pastamissingno_retro.special": {
 			"animation_length": 3,
 			"bones": {
 				"pastamissingno": {
@@ -205,7 +205,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.ground_idle": {
+		"animation.pastamissingno_retro.ground_idle": {
 			"loop": true,
 			"animation_length": 1.6,
 			"bones": {
@@ -301,7 +301,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.faint": {
+		"animation.pastamissingno_retro.faint": {
 			"animation_length": 2,
 			"bones": {
 				"body1": {
@@ -476,7 +476,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.ground_walk": {
+		"animation.pastamissingno_retro.ground_walk": {
 			"loop": true,
 			"animation_length": 1.4,
 			"bones": {
@@ -566,7 +566,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.physical": {
+		"animation.pastamissingno_retro.physical": {
 			"animation_length": 3,
 			"bones": {
 				"pastamissingno": {
@@ -764,7 +764,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.blink": {
+		"animation.pastamissingno_retro.blink": {
 			"animation_length": 0.125,
 			"bones": {
 				"body1": {
@@ -839,7 +839,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.air_idle": {
+		"animation.pastamissingno_retro.air_idle": {
 			"loop": true,
 			"animation_length": 1.6,
 			"bones": {
@@ -940,7 +940,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.recoil": {
+		"animation.pastamissingno_retro.recoil": {
 			"animation_length": 0.125,
 			"bones": {
 				"body1": {
@@ -1029,7 +1029,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.cry": {
+		"animation.pastamissingno_retro.cry": {
 			"animation_length": 1.5,
 			"bones": {
 				"pastamissingno": {
@@ -1117,7 +1117,7 @@
 				}
 			}
 		},
-		"animation.oldpastamissingno.sleep": {
+		"animation.pastamissingno_retro.sleep": {
 			"animation_length": 0.25,
 			"bones": {
 				"body4": {

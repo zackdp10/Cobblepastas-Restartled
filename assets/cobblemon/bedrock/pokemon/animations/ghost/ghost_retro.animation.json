@@ -1,7 +1,7 @@
 {
   "format_version": "1.8.0",
   "animations": {
-    "animation.ghost_shiny.ground_idle": {
+    "animation.ghost_retro.ground_idle": {
       "loop": true,
       "bones": {
         "torso": {
@@ -114,17 +114,17 @@
       "particle_effects": {
         "0.0": [
           {
-            "effect": "dread_smoke_shiny",
+            "effect": "dread_smoke",
             "locator": "gas"
           },
           {
-            "effect": "dread_smoke_shiny",
+            "effect": "dread_smoke",
             "locator": "gas"
           }
         ]
       }
     },
-    "animation.ghost_shiny.ground_walk": {
+    "animation.ghost_retro.ground_walk": {
       "loop": true,
       "bones": {
         "torso": {
@@ -242,17 +242,17 @@
       "particle_effects": {
         "0.0": [
           {
-            "effect": "dread_smoke_shiny",
+            "effect": "dread_smoke",
             "locator": "gas"
           },
           {
-            "effect": "dread_smoke_shiny",
+            "effect": "dread_smoke",
             "locator": "gas"
           }
         ]
       }
     },
-    "animation.ghost_shiny.air_idle": {
+    "animation.ghost_retro.air_idle": {
       "loop": true,
       "bones": {
         "torso": {
@@ -365,17 +365,17 @@
       "particle_effects": {
         "0.0": [
           {
-            "effect": "dread_smoke_shiny",
+            "effect": "dread_smoke",
             "locator": "gas"
           },
           {
-            "effect": "dread_smoke_shiny",
+            "effect": "dread_smoke",
             "locator": "gas"
           }
         ]
       }
     },
-    "animation.ghost_shiny.air_fly": {
+    "animation.ghost_retro.air_fly": {
       "loop": true,
       "bones": {
         "torso": {
@@ -493,17 +493,17 @@
       "particle_effects": {
         "0.0": [
           {
-            "effect": "dread_smoke_shiny",
+            "effect": "dread_smoke",
             "locator": "gas"
           },
           {
-            "effect": "dread_smoke_shiny",
+            "effect": "dread_smoke",
             "locator": "gas"
           }
         ]
       }
     },
-    "animation.ghost_shiny.cry": {
+    "animation.ghost_retro.cry": {
       "animation_length": 3.292653,
       "bones": {},
       "sound_effects": {

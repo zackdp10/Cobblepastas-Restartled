@@ -16,6 +16,20 @@
       "texture": "cobblemon:textures/pokemon/xthreetwo/xthreetwo_shiny.png"
     },
     {
+      "aspects": [ "pastasretro" ],
+      "poser": "cobblemon:xthreetwo_retro",
+      "model": "cobblemon:xthreetwo_retro.geo",
+      "texture": "cobblemon:textures/pokemon/xthreetwo/xthreetwo_retro.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+	"pastasretro"
+      ],
+      "texture": "cobblemon:textures/pokemon/xthreetwo/xthreetwo_retro_shiny.png"
+    },
+    {
       "aspects": [
         "alpha_eyes"
       ],

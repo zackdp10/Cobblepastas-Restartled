@@ -1,0 +1,20 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.xthreetwo_retro.ground_idle": {
+			"loop": true,
+			"bones": {
+				"pole1": {
+					"rotation": [17.5, 0, 0],
+					"position": [0, "0+(math.cos(q.anim_time*50*3+180)*0.2)", 0]
+				},
+				"pole2": {
+					"rotation": ["-52.5-(math.cos(q.anim_time*90*2+180)*10)*0.1", "-0-(math.cos(q.anim_time*90*2+180)*10)*0.1", "0+(math.sin(q.anim_time*90*3+180)*4)*0.1"]
+				},
+				"head": {
+					"rotation": ["-47.5-(math.cos(q.anim_time*90*2+180)*10)*0.1", "-0-(math.cos(q.anim_time*90*2+180)*10)*-0.1", "0+(math.sin(q.anim_time*90*3+180)*4)*0.1"]
+				}
+			}
+		}
+	}
+}
