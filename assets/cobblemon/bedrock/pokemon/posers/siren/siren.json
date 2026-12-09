@@ -1,17 +1,14 @@
 {
-  "portraitScale": 1.5,
-  "portraitTranslation": [
-    0,
-    0.8,
-    0
-  ],
+  "portraitScale": 2,
+  "portraitTranslation": [ -0.3, 1.2, 0 ],
   "profileScale": 0.75,
-  "profileTranslation": [
-    0,
-    0.65,
-    0
-  ],
+  "profileTranslation": [ 0, 0.65,  0 ],
   "rootBone": "siren",
+  "animations": {
+    "faint": "q.bedrock_primary('siren', 'faint', q.curve('one'))",
+    "recoil": "q.bedrock_stateful('siren', 'recoil')",
+    "cry": "q.bedrock_stateful('siren', 'cry')"
+  },
   "poses": {
     "standing": {
       "poseName": "standing",
@@ -25,7 +22,28 @@
       "animations": [
         "q.look('head')",
         "q.bedrock('siren', 'ground_idle')"
-      ]
+      ],
+      "quirks": [
+        "q.bedrock_quirk('siren', 'quirk_twitch1')",
+        "q.bedrock_quirk('siren', 'quirk_twitch2')"
+      ],
+      "isBattle": false
+    },
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "transformTicks": 20,
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.bedrock('siren', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('siren', 'quirk_twitch1')",
+        "q.bedrock_quirk('siren', 'quirk_twitch2')"
+      ],
+      "namedAnimations": {"cry": "q.bedrock_primary('siren', 'battle_cry', q.curve('symmetrical_wide'))"}
     },
     "walking": {
       "poseName": "walking",
@@ -38,8 +56,5 @@
         "q.bedrock('siren', 'ground_walk')"
       ]
     }
-  },
-  "animations": {
-    "cry": "q.bedrock_primary('siren', 'cry', q.curve('symmetrical_wide'), q.exclude_labels('all'))"
   }
 }

@@ -2,10 +2,10 @@
   "portraitScale": 1.8,
   "portraitTranslation": [
     -0.5,
-    2.2,
+    0.5,
     0
   ],
-  "profileScale": 0.5,
+  "profileScale": 1,
   "profileTranslation": [
     -0.05,
     1,
@@ -20,7 +20,8 @@
         "STAND",
         "NONE",
         "PORTRAIT",
-        "PROFILE"
+        "PROFILE",
+        "HOVER"
       ],
       "animations": [
         "q.look('head')",
@@ -38,7 +39,8 @@
       "poseName": "walking",
       "transformTicks": 10,
       "poseTypes": [
-        "WALK"
+        "WALK",
+        "FLY"
       ],
       "animations": [
         "q.look('head')",
@@ -55,7 +57,8 @@
       "poseName": "battle-idle",
       "transformTicks": 20,
       "poseTypes": [
-        "STAND"
+        "STAND",
+        "HOVER"
       ],
       "isBattle": true,
       "animations": [

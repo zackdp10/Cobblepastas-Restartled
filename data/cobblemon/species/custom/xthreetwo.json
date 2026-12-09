@@ -24,7 +24,7 @@
     "moving": {
       "canLook": true,
       "walk": {
-        "canWalk": true,
+        "canWalk": false,
         "avoidsLand": false
       },
       "swim": {

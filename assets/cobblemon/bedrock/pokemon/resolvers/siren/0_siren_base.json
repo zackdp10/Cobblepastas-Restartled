@@ -10,9 +10,9 @@
       "layers": []
     },
     {
-      "aspects": [
-        "shiny"
-      ],
+      "aspects": [ "shiny" ],
+      "poser": "cobblemon:siren",
+      "model": "cobblemon:siren.geo",
       "texture": "cobblemon:textures/pokemon/siren/siren_shiny.png"
     },
     {
@@ -24,6 +24,29 @@
           "emissive": true,
           "name": "alpha_eyes",
           "texture": "cobblemon:textures/pokemon/siren/siren_alpha.png"
+        }
+      ]
+    },
+    {
+      "aspects": ["pastasretro"],
+      "poser": "cobblemon:oldsiren",
+      "model": "cobblemon:oldsiren.geo",
+      "texture": "cobblemon:textures/pokemon/siren/oldsiren.png",
+      "layers": []
+    },
+    {
+      "aspects": [ "shiny", "pastasretro" ],
+      "poser": "cobblemon:oldsiren",
+      "model": "cobblemon:oldsiren.geo",
+      "texture": "cobblemon:textures/pokemon/siren/oldsiren_shiny.png"
+    },
+    {
+      "aspects": [ "alpha_eyes", "pastaretro" ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/siren/oldsiren_alpha.png"
         }
       ]
     }
