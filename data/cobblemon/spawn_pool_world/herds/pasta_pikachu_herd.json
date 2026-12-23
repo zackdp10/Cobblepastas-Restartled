@@ -1,0 +1,86 @@
+{
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "pikachu-pasta-herd-1",
+      "levelRange": "5-80",
+      "maxHerdSize": 8,
+      "presets": [
+        "natural"
+      ],
+      "spawnablePositionType": "grounded",
+      "type": "pokemon-herd",
+      "bucket": "uncommon",
+      "weight": 14.6,
+      "weightMultipliers": [
+        {
+        
+        "multiplier": 2,
+        "condition": {
+          "isRaining": true
+        }
+      },
+      {
+        
+        "multiplier": 10,
+        "condition": {
+          "isThundering": true
+        }
+      }
+    ],
+      "condition": {
+        "biomes": [
+          "minecraft:frozen_peaks"
+        ]
+      },
+      "herdablePokemon": [
+        {
+          "isFollower": false,
+          "isLeader": true,
+          "levelRange": "20-55",
+          "levelRangeOffset": "-3-3",
+          "maxTimes": 1,
+          "pokemon": "pikachu scale_modifier=2.0",
+          "weight": 95
+        },
+        {
+          "isFollower": false,
+          "isLeader": true,
+          "levelRange": "45-80",
+          "levelRangeOffset": "-2-4",
+          "maxTimes": 1,
+          "pokemon": "freakachu",
+          "weight": 5
+        },
+        {
+          "isFollower": true,
+          "isLeader": false,
+          "levelRange": "5-19",
+          "levelRangeOffset": "-4-2",
+          "maxTimes": 3,
+          "pokemon": "pinkachu",
+          "weight": 1
+        },
+        {
+          "isFollower": true,
+          "isLeader": false,
+          "levelRange": "19-29",
+          "levelRangeOffset": "-3-3",
+          "maxTimes": 10,
+          "pokemon": "pichu",
+          "weight": 80
+        },
+        {
+          "isFollower": true,
+          "isLeader": false,
+          "levelRange": "19-29",
+          "levelRangeOffset": "-3-3",
+          "maxTimes": 1,
+          "pokemon": "pikachu",
+          "weight": 19
+        }
+      ]
+    }
+  ]
+}
