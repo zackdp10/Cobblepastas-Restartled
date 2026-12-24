@@ -7,51 +7,80 @@
         "male"
       ],
       "poser": "cobblemon:freakachu",
-      "model": "cobblemon:freakachu_male.geo",
+      "model": "cobblemon:freakachu.geo",
       "texture": "cobblemon:textures/pokemon/freakachu/freakachu.png",
       "layers": []
     },
+
     {
       "aspects": [
         "male",
         "shiny"
       ],
+      "poser": "cobblemon:freakachu",
+      "model": "cobblemon:freakachu.geo",
       "texture": "cobblemon:textures/pokemon/freakachu/freakachu_shiny.png",
       "layers": []
     },
+
     {
       "aspects": [
         "female"
       ],
       "poser": "cobblemon:freakachu",
-      "model": "cobblemon:freakachu_female.geo",
-      "texture": "cobblemon:textures/pokemon/freakachu/freakachu.png",
+      "model": "cobblemon:freakachu.geo",
+      "texture": "cobblemon:textures/pokemon/freakachu/freakachu_female.png",
       "layers": []
     },
+
     {
       "aspects": [
         "female",
         "shiny"
       ],
-      "texture": "cobblemon:textures/pokemon/freakachu/freakachu_shiny.png",
+      "poser": "cobblemon:freakachu",
+      "model": "cobblemon:freakachu.geo",
+      "texture": "cobblemon:textures/pokemon/freakachu/freakachu_female_shiny.png",
       "layers": []
     },
+
+
+
+
     {
       "aspects": [
-        "male",
-        "alpha_eyes"
+        "pastasretro"
       ],
-      "layers": [
-        {
-          "emissive": true,
-          "name": "alpha_eyes",
-          "texture": "cobblemon:textures/pokemon/freakachu/freakachu_alpha.png"
-        }
-      ]
+      "poser": "cobblemon:freakachu_retro",
+      "model": "cobblemon:freakachu_retro.geo",
+      "texture": "cobblemon:textures/pokemon/freakachu/freakachu_retro.png",
+      "layers": []
     },
+
     {
       "aspects": [
-        "female",
+        "pastasretro",
+        "shiny"
+      ],
+      "poser": "cobblemon:freakachu_retro",
+      "model": "cobblemon:freakachu_retro.geo",
+      "texture": "cobblemon:textures/pokemon/freakachu/freakachu_retro_shiny.png",
+      "layers": []
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+      "aspects": [
         "alpha_eyes"
       ],
       "layers": [

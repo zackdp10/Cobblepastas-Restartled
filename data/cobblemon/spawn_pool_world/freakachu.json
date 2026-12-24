@@ -1,0 +1,40 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "freakachu-1",
+      "pokemon": "freakachu",
+      "presets": [
+        "natural"
+      ],
+      "spawnablePositionType": "grounded",
+      "type": "pokemon",
+      "bucket": "rare",
+      "level": "55-80",
+      "weight": 5.0,
+      "weightMultipliers": [
+        {
+
+        "multiplier": 2,
+        "condition": {
+          "isRaining": true
+        }
+      },
+      {
+        
+        "multiplier": 5,
+        "condition": {
+          "isThundering": true
+        }
+      }
+    ],
+      "condition": {
+        "biomes": [
+          "minecraft:frozen_peaks"
+        ]
+      }
+    }
+  ]
+}
